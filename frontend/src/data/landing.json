@@ -1,0 +1,254 @@
+{
+ "corpus": {
+  "docs": 1195,
+  "lcd": 851,
+  "ncd": 344,
+  "spans": 14442,
+  "distinct_span_texts": 10435,
+  "source": "CMS Medicare Coverage Database exports (ncd.zip, current_lcd.zip), downloaded 2026-11-30"
+ },
+ "retrieval": {
+  "code_grounded": {
+   "bm25": {
+    "mrr": 0.4755,
+    "r5": 0.5859,
+    "r10": 0.6797
+   },
+   "dense": {
+    "mrr": 0.4528,
+    "r5": 0.6016,
+    "r10": 0.7031
+   },
+   "hybrid": {
+    "mrr": 0.5007,
+    "r5": 0.6172,
+    "r10": 0.7031
+   },
+   "hybrid+rerank": {
+    "mrr": 0.4645,
+    "r5": 0.5938,
+    "r10": 0.7188
+   },
+   "n": 128
+  },
+  "passage_questions": {
+   "bm25": {
+    "mrr": 0.5767,
+    "r5": 0.7067,
+    "r10": 0.8267
+   },
+   "dense": {
+    "mrr": 0.5822,
+    "r5": 0.7333,
+    "r10": 0.82
+   },
+   "hybrid": {
+    "mrr": 0.6254,
+    "r5": 0.82,
+    "r10": 0.8867
+   },
+   "hybrid+rerank": {
+    "mrr": 0.6497,
+    "r5": 0.8067,
+    "r10": 0.9
+   },
+   "n": 150
+  }
+ },
+ "checker": {
+  "verbatim": {
+   "n": 80,
+   "accepted": 0.975
+  },
+  "paraphrase": {
+   "n": 80,
+   "accepted": 0.6
+  },
+  "contradiction": {
+   "n": 77,
+   "accepted": 0.156
+  },
+  "wrong_span": {
+   "n": 80,
+   "accepted": 0.0
+  },
+  "number_swap": {
+   "n": 13,
+   "accepted": 0.0
+  },
+  "supported_accept_rate": 0.787,
+  "unsupported_accept_rate": 0.071,
+  "precision_of_accepted": 0.913
+ },
+ "letters": {
+  "bm25": {
+   "cases": 30,
+   "llm_failures": 0,
+   "sentences_drafted": 141,
+   "first_pass_support": 0.199,
+   "kept_per_letter_mean": 6.13,
+   "letters_with_zero_kept": 0,
+   "relevant_citation": 0.463,
+   "letters_citing_relevant": 0.6,
+   "median_seconds": 38.67
+  },
+  "dense": {
+   "cases": 30,
+   "llm_failures": 0,
+   "sentences_drafted": 135,
+   "first_pass_support": 0.178,
+   "kept_per_letter_mean": 4.67,
+   "letters_with_zero_kept": 0,
+   "relevant_citation": 0.457,
+   "letters_citing_relevant": 0.633,
+   "median_seconds": 49.92
+  },
+  "hybrid+rerank": {
+   "cases": 30,
+   "llm_failures": 0,
+   "sentences_drafted": 125,
+   "first_pass_support": 0.128,
+   "kept_per_letter_mean": 4.97,
+   "letters_with_zero_kept": 0,
+   "relevant_citation": 0.351,
+   "letters_citing_relevant": 0.533,
+   "median_seconds": 41.95
+  },
+  "hybrid+rerank (extractive, no LLM)": {
+   "cases": 30,
+   "llm_failures": 0,
+   "sentences_drafted": 149,
+   "first_pass_support": 1.0,
+   "kept_per_letter_mean": 4.97,
+   "letters_with_zero_kept": 0,
+   "relevant_citation": 0.429,
+   "letters_citing_relevant": 0.633,
+   "median_seconds": 1.07
+  }
+ },
+ "titles": [
+  "Urodynamics",
+  "Pediatric Liver Transplantation",
+  "Automated Detection and Quantification of Brain MRIs",
+  "Speech-Language Pathology Services for the Treatment of Dysphagia",
+  "Prostate Specific Antigen",
+  "Echocardiography",
+  "Transtelephonic Spirometry",
+  "Off-label Use of Rituximab and Rituximab Biosimilars",
+  "Tumor Antigen by Immunoassay - CA 15-3/CA 27.29",
+  "Treatment of Drug Abuse (Chemical Dependency)",
+  "Intraocular Lenses (IOLs)",
+  "FDG PET for Thyroid Cancer (Replaced with Section 220.6.17) - RETIRED",
+  "Cochlear Implantation",
+  "Diagnostic Pap Smears - RETIRED",
+  "Enteral and Parenteral Nutritional Therapy - RETIRED",
+  "Extracranial-Intracranial (EC-IC) Arterial Bypass Surgery",
+  "Urine Culture, Bacterial",
+  "Respiratory Care",
+  "MolDX: Melanoma Risk Stratification Molecular Testing",
+  "FDG PET for Refractory Seizures",
+  "Pharmacogenomics Testing",
+  "Trigger Point Injections",
+  "Intrapulmonary Percussive Ventilation System",
+  "Thermal Intradiscal Procedures (TIPs)",
+  "Transcranial Magnetic Stimulation",
+  "Ultrasound Diagnostic Procedures",
+  "Ambulatory Blood Pressure Monitoring",
+  "MolDX: Decision Dx-UM (Uveal Melanoma)",
+  "FDG PET for Melanoma (Replaced with Section 220.6.17) - RETIRED",
+  "FDG PET for Dementia and Neurodegenerative Diseases",
+  "Outpatient Speech Language Pathology",
+  "Diagnostic Pap Smears",
+  "Outpatient Sleep Studies",
+  "Erythropoiesis Stimulating Agents (ESA)",
+  "Apheresis (Therapeutic Pheresis)",
+  "Acupuncture for Osteoarthritis",
+  "Lumbar Artificial Disc Replacement (LADR)",
+  "Portable Hand-Held X-Ray Instrument",
+  "Computerized Corneal Topography",
+  "RAST Type Tests",
+  "Mechanical In-exsufflation Devices",
+  "Oximetry Services",
+  "External Counterpulsation (ECP) Therapy for Severe Angina",
+  "Visual Fields",
+  "Computed Tomography Cerebral Perfusion Analysis (CTP)",
+  "MolDX: Prometheus IBD sgi Diagnostic Policy",
+  "4Kscore Test Algorithm",
+  "Cytogenetic Studies"
+ ],
+ "sample": {
+  "case": "A000",
+  "kept": [
+   {
+    "text": "Title XVIII of the Social Security Act, section 1862(a)(1)(A).",
+    "cites": [
+     "P2"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 1.0,
+    "evidence": {
+     "P2": "Title XVIII of the Social Security Act, section 1862(a)(1)(A)."
+    }
+   },
+   {
+    "text": "This section allows coverage and payment for only those services that are considered to be medically reasonable and necessary.",
+    "cites": [
+     "P2"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 1.0,
+    "evidence": {
+     "P2": "This section allows coverage and payment for only those services that are considered to be medically reasonable and necessary."
+    }
+   },
+   {
+    "text": "Title XVIII of the Social Security Act, section 1833(e).",
+    "cites": [
+     "P2"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 1.0,
+    "evidence": {
+     "P2": "Title XVIII of the Social Security Act, section 1833(e)."
+    }
+   },
+   {
+    "text": "Medicare payment for any claim which lacks the necessary information to process the claim.",
+    "cites": [
+     "P2"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 0.999,
+    "evidence": {
+     "P2": "This section prohibits Medicare payment for any claim which lacks the necessary information to process the claim."
+    }
+   }
+  ],
+  "rejected": [
+   {
+    "text": "The claim for prolotherapy (M0076) was denied because it is not deemed medically necessary, as stated in the payer's reason code CO-50.",
+    "cites": [],
+    "supported": false,
+    "repaired": false,
+    "reasons": [
+     "cites no source"
+    ],
+    "lexical": 0.0,
+    "semantic": null,
+    "evidence": {}
+   }
+  ]
+ }
+}

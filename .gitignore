@@ -1,0 +1,16 @@
+.venv/
+# training data at the repo root only; frontend/src/data holds committed UI data
+/data/
+__pycache__/
+*.pyc
+.env
+*.db
+node_modules/
+.next/
+.pytest_cache/
+.ruff_cache/
+.vercel
+.env*
+!.env.example
+.vercel
+assets/screenshots/*.tmp

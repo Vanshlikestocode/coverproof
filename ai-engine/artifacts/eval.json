@@ -1,0 +1,288 @@
+{
+ "checker": {
+  "thresholds": {
+   "lexical": 0.9,
+   "semantic": 0.0
+  },
+  "dev": {
+   "verbatim": {
+    "n": 80,
+    "accepted": 0.95
+   },
+   "paraphrase": {
+    "n": 80,
+    "accepted": 0.688
+   },
+   "contradiction": {
+    "n": 75,
+    "accepted": 0.2
+   },
+   "wrong_span": {
+    "n": 80,
+    "accepted": 0.0
+   },
+   "number_swap": {
+    "n": 12,
+    "accepted": 0.0
+   },
+   "supported_accept_rate": 0.819,
+   "unsupported_accept_rate": 0.09,
+   "precision_of_accepted": 0.897
+  },
+  "test": {
+   "verbatim": {
+    "n": 80,
+    "accepted": 0.975
+   },
+   "paraphrase": {
+    "n": 80,
+    "accepted": 0.6
+   },
+   "contradiction": {
+    "n": 77,
+    "accepted": 0.156
+   },
+   "wrong_span": {
+    "n": 80,
+    "accepted": 0.0
+   },
+   "number_swap": {
+    "n": 13,
+    "accepted": 0.0
+   },
+   "supported_accept_rate": 0.787,
+   "unsupported_accept_rate": 0.071,
+   "precision_of_accepted": 0.913
+  },
+  "default_thresholds_test": {
+   "verbatim": {
+    "n": 80,
+    "accepted": 0.95
+   },
+   "paraphrase": {
+    "n": 80,
+    "accepted": 0.988
+   },
+   "contradiction": {
+    "n": 77,
+    "accepted": 0.714
+   },
+   "wrong_span": {
+    "n": 80,
+    "accepted": 0.0
+   },
+   "number_swap": {
+    "n": 13,
+    "accepted": 0.154
+   },
+   "supported_accept_rate": 0.969,
+   "unsupported_accept_rate": 0.335,
+   "precision_of_accepted": 0.731
+  },
+  "pairs": {
+   "dev": 327,
+   "test": 330
+  },
+  "note": "paraphrase/contradiction labels are LLM-written and noisy; verbatim/wrong_span/number_swap labels hold by construction"
+ },
+ "retrieval": {
+  "code_grounded": {
+   "n": 128,
+   "bm25": {
+    "recall@1": 0.3906,
+    "recall@3": 0.5312,
+    "recall@5": 0.5859,
+    "recall@10": 0.6797,
+    "mrr@10": 0.4755,
+    "median_ms": 0.3
+   },
+   "dense": {
+    "recall@1": 0.3438,
+    "recall@3": 0.5156,
+    "recall@5": 0.6016,
+    "recall@10": 0.7031,
+    "mrr@10": 0.4528,
+    "median_ms": 10.0
+   },
+   "hybrid": {
+    "recall@1": 0.3984,
+    "recall@3": 0.5781,
+    "recall@5": 0.6172,
+    "recall@10": 0.7031,
+    "mrr@10": 0.5007,
+    "median_ms": 34.4
+   },
+   "bm25+rerank": {
+    "recall@1": 0.3516,
+    "recall@3": 0.5391,
+    "recall@5": 0.6172,
+    "recall@10": 0.7031,
+    "mrr@10": 0.4605,
+    "median_ms": 1934.5
+   },
+   "dense+rerank": {
+    "recall@1": 0.3594,
+    "recall@3": 0.5391,
+    "recall@5": 0.6172,
+    "recall@10": 0.7266,
+    "mrr@10": 0.47,
+    "median_ms": 2250.9
+   },
+   "hybrid+rerank": {
+    "recall@1": 0.3516,
+    "recall@3": 0.5547,
+    "recall@5": 0.5938,
+    "recall@10": 0.7188,
+    "mrr@10": 0.4645,
+    "median_ms": 2061.3
+   },
+   "ci_mrr_hybrid_rerank_minus_best_single": {
+    "baseline": "bm25",
+    "delta": -0.011,
+    "ci95": [
+     -0.0649,
+     0.0434
+    ]
+   },
+   "ci_mrr_hybrid_rerank_minus_hybrid": {
+    "delta": -0.0362,
+    "ci95": [
+     -0.0918,
+     0.0171
+    ]
+   }
+  },
+  "passage_questions": {
+   "n": 150,
+   "bm25": {
+    "recall@1": 0.46,
+    "recall@3": 0.66,
+    "recall@5": 0.7067,
+    "recall@10": 0.8267,
+    "mrr@10": 0.5767,
+    "median_ms": 1.3
+   },
+   "dense": {
+    "recall@1": 0.4733,
+    "recall@3": 0.6667,
+    "recall@5": 0.7333,
+    "recall@10": 0.82,
+    "mrr@10": 0.5822,
+    "median_ms": 24.8
+   },
+   "hybrid": {
+    "recall@1": 0.5067,
+    "recall@3": 0.68,
+    "recall@5": 0.82,
+    "recall@10": 0.8867,
+    "mrr@10": 0.6254,
+    "median_ms": 36.6
+   },
+   "bm25+rerank": {
+    "recall@1": 0.5333,
+    "recall@3": 0.7133,
+    "recall@5": 0.7867,
+    "recall@10": 0.88,
+    "mrr@10": 0.6426,
+    "median_ms": 1132.6
+   },
+   "dense+rerank": {
+    "recall@1": 0.5467,
+    "recall@3": 0.7267,
+    "recall@5": 0.8,
+    "recall@10": 0.88,
+    "mrr@10": 0.6539,
+    "median_ms": 1001.2
+   },
+   "hybrid+rerank": {
+    "recall@1": 0.54,
+    "recall@3": 0.7133,
+    "recall@5": 0.8067,
+    "recall@10": 0.9,
+    "mrr@10": 0.6497,
+    "median_ms": 2036.8
+   },
+   "ci_mrr_hybrid_rerank_minus_best_single": {
+    "baseline": "dense",
+    "delta": 0.0675,
+    "ci95": [
+     0.0062,
+     0.1305
+    ]
+   },
+   "ci_mrr_hybrid_rerank_minus_hybrid": {
+    "delta": 0.0243,
+    "ci95": [
+     -0.0302,
+     0.0792
+    ]
+   }
+  }
+ },
+ "corpus": {
+  "docs": 1195,
+  "lcd": 851,
+  "ncd": 344,
+  "spans": 14442,
+  "distinct_span_texts": 10435,
+  "source": "CMS Medicare Coverage Database exports (ncd.zip, current_lcd.zip), downloaded 2026-11-30"
+ },
+ "passage_question_term_overlap_median": 0.625,
+ "machine": "arm64 Darwin, CPU onnxruntime int8",
+ "generated": "2026-11-30 22:51",
+ "letters": {
+  "model": "llama3.2",
+  "results": {
+   "bm25": {
+    "cases": 30,
+    "llm_failures": 0,
+    "sentences_drafted": 141,
+    "first_pass_support": 0.199,
+    "kept_per_letter_mean": 6.13,
+    "letters_with_zero_kept": 0,
+    "relevant_citation": 0.463,
+    "letters_citing_relevant": 0.6,
+    "median_seconds": 38.67
+   },
+   "dense": {
+    "cases": 30,
+    "llm_failures": 0,
+    "sentences_drafted": 135,
+    "first_pass_support": 0.178,
+    "kept_per_letter_mean": 4.67,
+    "letters_with_zero_kept": 0,
+    "relevant_citation": 0.457,
+    "letters_citing_relevant": 0.633,
+    "median_seconds": 49.92
+   },
+   "hybrid+rerank": {
+    "cases": 30,
+    "llm_failures": 0,
+    "sentences_drafted": 125,
+    "first_pass_support": 0.128,
+    "kept_per_letter_mean": 4.97,
+    "letters_with_zero_kept": 0,
+    "relevant_citation": 0.351,
+    "letters_citing_relevant": 0.533,
+    "median_seconds": 41.95
+   },
+   "hybrid+rerank (extractive, no LLM)": {
+    "cases": 30,
+    "llm_failures": 0,
+    "sentences_drafted": 149,
+    "first_pass_support": 1.0,
+    "kept_per_letter_mean": 4.97,
+    "letters_with_zero_kept": 0,
+    "relevant_citation": 0.429,
+    "letters_citing_relevant": 0.633,
+    "median_seconds": 1.07
+   }
+  },
+  "runs": {
+   "bm25": "2026-12-03 (run 1, row complete; run interrupted later)",
+   "dense": "2026-12-03 (run 1, row complete; run interrupted later)",
+   "hybrid+rerank": "2026-12-04 12:59",
+   "hybrid+rerank (extractive, no LLM)": "2026-12-04 16:27"
+  }
+ }
+}

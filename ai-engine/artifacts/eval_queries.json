@@ -1,0 +1,3630 @@
+[
+ {
+  "id": "A000",
+  "set": "code_grounded",
+  "query": "Claim for prolotherapy (M0076) was denied as not reasonable and necessary. Which coverage criteria support an appeal?",
+  "hcpcs": "M0076",
+  "service": "prolotherapy",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "L38745",
+   "L38937",
+   "L39023",
+   "L39058",
+   "L39068",
+   "L39071",
+   "NCD 270.3"
+  ]
+ },
+ {
+  "id": "A001",
+  "set": "code_grounded",
+  "query": "What does Medicare require before it covers electrical stimulation, (unattended), to one or more areas, for wound care other than described in g0281 (G0282)?",
+  "hcpcs": "G0282",
+  "service": "electrical stimulation, (unattended), to one or more areas, for wound care other than described in g0281",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "L35249",
+   "NCD 150.6",
+   "NCD 150.7",
+   "NCD 30.3"
+  ]
+ },
+ {
+  "id": "A002",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied injection, onabotulinumtoxina, 1 unit (J0585) for a beneficiary with Monoplegia of lower limb affecting right nondominant side (G83.13)?",
+  "hcpcs": "J0585",
+  "service": "injection, onabotulinumtoxina, 1 unit",
+  "icd10": "G83.13",
+  "diagnosis": "Monoplegia of lower limb affecting right nondominant side",
+  "relevant_docs": [
+   "L35170",
+   "L35172",
+   "L39832",
+   "L39836",
+   "L39857",
+   "L39909"
+  ]
+ },
+ {
+  "id": "A003",
+  "set": "code_grounded",
+  "query": "Claim for remote assessment of recorded video and/or images submitted by an established patient (e.g., store and forward), including interpretation with follow-up with the patient within 24 business hours, not originating from a related service provided within the previous 7 days nor leading to a service or procedure within the next 24 hours or soonest available appointment (G2250) was denied as not reasonable and necessary. Diagnosis: Minimally displaced Zone II fracture of sacrum, initial encounter for closed fracture (S32.121A). Which coverage criteria support an appeal?",
+  "hcpcs": "G2250",
+  "service": "remote assessment of recorded video and/or images submitted by an established patient (e.g., store and forward), including interpretation with follow-up with the patient within 24 business hours, not originating from a related service provided within the previous 7 days nor leading to a service or procedure within the next 24 hours or soonest available appointment",
+  "icd10": "S32.121A",
+  "diagnosis": "Minimally displaced Zone II fracture of sacrum, initial encounter for closed fracture",
+  "relevant_docs": [
+   "L33942",
+   "NCD 150.5",
+   "NCD 160.7",
+   "NCD 230.18",
+   "NCD 250.1",
+   "NCD 270.1",
+   "NCD 270.2",
+   "NCD 270.3",
+   "NCD 270.4",
+   "NCD 270.5",
+   "NCD 270.6",
+   "NCD 280.3",
+   "NCD 30.1"
+  ]
+ },
+ {
+  "id": "A004",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: dermal filler injection(s) for the treatment of facial lipodystrophy syndrome (lds) (e.g., as a result of highly active antiretroviral therapy) (G0429) billed with ICD-10 R09.81 Nasal congestion. What does the coverage policy require?",
+  "hcpcs": "G0429",
+  "service": "dermal filler injection(s) for the treatment of facial lipodystrophy syndrome (lds) (e.g., as a result of highly active antiretroviral therapy)",
+  "icd10": "R09.81",
+  "diagnosis": "Nasal congestion",
+  "relevant_docs": [
+   "L39051",
+   "L39506",
+   "NCD 140.2",
+   "NCD 140.4",
+   "NCD 250.4",
+   "NCD 250.5"
+  ]
+ },
+ {
+  "id": "A005",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied injection, pegfilgrastim-pbbk (fylnetra), biosimilar, 0.5 mg (Q5130) for a beneficiary with Malignant neoplasm of female genital organ, unspecified (C57.9)?",
+  "hcpcs": "Q5130",
+  "service": "injection, pegfilgrastim-pbbk (fylnetra), biosimilar, 0.5 mg",
+  "icd10": "C57.9",
+  "diagnosis": "Malignant neoplasm of female genital organ, unspecified",
+  "relevant_docs": [
+   "L37176"
+  ]
+ },
+ {
+  "id": "A006",
+  "set": "code_grounded",
+  "query": "Claim for injection, onabotulinumtoxina, 1 unit (J0585) was denied as not reasonable and necessary. Diagnosis: Myalgia of auxiliary muscles, head and neck (M79.12). Which coverage criteria support an appeal?",
+  "hcpcs": "J0585",
+  "service": "injection, onabotulinumtoxina, 1 unit",
+  "icd10": "M79.12",
+  "diagnosis": "Myalgia of auxiliary muscles, head and neck",
+  "relevant_docs": [
+   "L33912",
+   "L35010",
+   "NCD 150.7",
+   "NCD 270.3",
+   "NCD 30.3"
+  ]
+ },
+ {
+  "id": "A007",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: injection, bevacizumab-maly, biosimilar, (alymsys), 10 mg (Q5126) billed with ICD-10 E13.3592 Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye. What does the coverage policy require?",
+  "hcpcs": "Q5126",
+  "service": "injection, bevacizumab-maly, biosimilar, (alymsys), 10 mg",
+  "icd10": "E13.3592",
+  "diagnosis": "Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye",
+  "relevant_docs": [
+   "L33394"
+  ]
+ },
+ {
+  "id": "A008",
+  "set": "code_grounded",
+  "query": "Claim for interfyl, 1 mg (Q4171) was denied as not reasonable and necessary. Which coverage criteria support an appeal?",
+  "hcpcs": "Q4171",
+  "service": "interfyl, 1 mg",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "L39116",
+   "L39128",
+   "L39139",
+   "L39575",
+   "L39624",
+   "L39877",
+   "L39879"
+  ]
+ },
+ {
+  "id": "A009",
+  "set": "code_grounded",
+  "query": "Claim for probe, image-guided, robotic, waterjet ablation (C2596) was denied as not reasonable and necessary. Diagnosis: Benign prostatic hyperplasia with lower urinary tract symptoms (N40.1). Which coverage criteria support an appeal?",
+  "hcpcs": "C2596",
+  "service": "probe, image-guided, robotic, waterjet ablation",
+  "icd10": "N40.1",
+  "diagnosis": "Benign prostatic hyperplasia with lower urinary tract symptoms",
+  "relevant_docs": [
+   "L35490",
+   "L38367",
+   "L38378",
+   "L38549",
+   "L38682",
+   "L38705",
+   "L38712",
+   "L38726"
+  ]
+ },
+ {
+  "id": "A010",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: injection, rimabotulinumtoxinb, 100 units (J0587) billed with ICD-10 H50.22 Vertical strabismus, left eye. What does the coverage policy require?",
+  "hcpcs": "J0587",
+  "service": "injection, rimabotulinumtoxinb, 100 units",
+  "icd10": "H50.22",
+  "diagnosis": "Vertical strabismus, left eye",
+  "relevant_docs": [
+   "L33274",
+   "L35170",
+   "L35172",
+   "L38809",
+   "L39832",
+   "L39836",
+   "L39857",
+   "L39909"
+  ]
+ },
+ {
+  "id": "A011",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied technetium tc-99m sestamibi, diagnostic, per study dose (A9500) for a beneficiary with Pulmonary hypertension due to left heart disease (I27.22)?",
+  "hcpcs": "A9500",
+  "service": "technetium tc-99m sestamibi, diagnostic, per study dose",
+  "icd10": "I27.22",
+  "diagnosis": "Pulmonary hypertension due to left heart disease",
+  "relevant_docs": [
+   "L33457"
+  ]
+ },
+ {
+  "id": "A012",
+  "set": "code_grounded",
+  "query": "Claim for topical hyperbaric oxygen chamber, disposable (A4575) was denied as not reasonable and necessary. Which coverage criteria support an appeal?",
+  "hcpcs": "A4575",
+  "service": "topical hyperbaric oxygen chamber, disposable",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "L37873",
+   "NCD 20.29"
+  ]
+ },
+ {
+  "id": "A013",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: home sleep study test (hst) with type ii portable monitor, unattended; minimum of 7 channels: eeg, eog, emg, ecg/heart rate, airflow, respiratory effort and oxygen saturation (G0398) billed with ICD-10 F51.5 Nightmare disorder. What does the coverage policy require?",
+  "hcpcs": "G0398",
+  "service": "home sleep study test (hst) with type ii portable monitor, unattended; minimum of 7 channels: eeg, eog, emg, ecg/heart rate, airflow, respiratory effort and oxygen saturation",
+  "icd10": "F51.5",
+  "diagnosis": "Nightmare disorder",
+  "relevant_docs": [
+   "L33405",
+   "L35050",
+   "L36593",
+   "NCD 240.4",
+   "NCD 240.4.1"
+  ]
+ },
+ {
+  "id": "A014",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied injection, onabotulinumtoxina, 1 unit (J0585) for a beneficiary with Follicular lymphoma grade IIIb, in remission (C82.4A)?",
+  "hcpcs": "J0585",
+  "service": "injection, onabotulinumtoxina, 1 unit",
+  "icd10": "C82.4A",
+  "diagnosis": "Follicular lymphoma grade IIIb, in remission",
+  "relevant_docs": [
+   "L34434"
+  ]
+ },
+ {
+  "id": "A015",
+  "set": "code_grounded",
+  "query": "Claim for trimming of dystrophic nails, any number (G0127) was denied as not reasonable and necessary. Diagnosis: Atherosclerosis of native arteries of extremities with intermittent claudication, left leg (I70.212). Which coverage criteria support an appeal?",
+  "hcpcs": "G0127",
+  "service": "trimming of dystrophic nails, any number",
+  "icd10": "I70.212",
+  "diagnosis": "Atherosclerosis of native arteries of extremities with intermittent claudication, left leg",
+  "relevant_docs": [
+   "L33636",
+   "L33941",
+   "L35138",
+   "L37643",
+   "NCD 70.2.1"
+  ]
+ },
+ {
+  "id": "A016",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: injection, pamidronate disodium, per 30 mg (J2430) billed with ICD-10 M80.0B2K Age-related osteoporosis with current pathological fracture, left pelvis, subsequent encounter for fracture with nonunion. What does the coverage policy require?",
+  "hcpcs": "J2430",
+  "service": "injection, pamidronate disodium, per 30 mg",
+  "icd10": "M80.0B2K",
+  "diagnosis": "Age-related osteoporosis with current pathological fracture, left pelvis, subsequent encounter for fracture with nonunion",
+  "relevant_docs": [
+   "L34648"
+  ]
+ },
+ {
+  "id": "A017",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied revision or replacement of hypoglossal nerve neurostimulator array including connection to existing pulse generator (C8008) for a beneficiary with Body mass index [BMI] 27.0-27.9, adult (Z68.27)?",
+  "hcpcs": "C8008",
+  "service": "revision or replacement of hypoglossal nerve neurostimulator array including connection to existing pulse generator",
+  "icd10": "Z68.27",
+  "diagnosis": "Body mass index [BMI] 27.0-27.9, adult",
+  "relevant_docs": [
+   "L35490",
+   "L36839",
+   "L38276",
+   "L38310",
+   "L38528",
+   "NCD 160.7",
+   "NCD 240.4",
+   "NCD 240.4.1"
+  ]
+ },
+ {
+  "id": "A018",
+  "set": "code_grounded",
+  "query": "Claim for injection, atropine sulfate, 0.01 mg (J0461) was denied as not reasonable and necessary. Diagnosis: Adverse effect of smallpox vaccines, initial encounter (T50.B15A). Which coverage criteria support an appeal?",
+  "hcpcs": "J0461",
+  "service": "injection, atropine sulfate, 0.01 mg",
+  "icd10": "T50.B15A",
+  "diagnosis": "Adverse effect of smallpox vaccines, initial encounter",
+  "relevant_docs": [
+   "L34338"
+  ]
+ },
+ {
+  "id": "A019",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: current perception threshold/sensory nerve conduction test, (snct) per limb, any nerve (G0255) billed with ICD-10 M51.85 Other intervertebral disc disorders, thoracolumbar region. What does the coverage policy require?",
+  "hcpcs": "G0255",
+  "service": "current perception threshold/sensory nerve conduction test, (snct) per limb, any nerve",
+  "icd10": "M51.85",
+  "diagnosis": "Other intervertebral disc disorders, thoracolumbar region",
+  "relevant_docs": [
+   "L34594",
+   "L35048",
+   "L35098",
+   "L35897",
+   "L36524",
+   "NCD 160.23"
+  ]
+ },
+ {
+  "id": "A020",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied drug test(s), definitive, utilizing drug identification methods able to identify individual drugs and distinguish between structural isomers (but not necessarily stereoisomers), including but not limited to gc/ms (any type, single or tandem) and lc/ms (any type, single or tandem), excluding immunoassays (e.g., ia, eia, elisa, emit, fpia) and enzymatic methods (e.g., alcohol dehydrogenase), performed without method or drug-specific calibration, without matrix-matched quality control material, or without use of stable isotope or other universally recognized internal standard(s) for each drug, drug metabolite or drug class per specimen; qualitative or quantitative, all sources, includes specimen validity testing, per day, any number of drug classes (G0659) for a beneficiary with Cannabis abuse with withdrawal (F12.13)?",
+  "hcpcs": "G0659",
+  "service": "drug test(s), definitive, utilizing drug identification methods able to identify individual drugs and distinguish between structural isomers (but not necessarily stereoisomers), including but not limited to gc/ms (any type, single or tandem) and lc/ms (any type, single or tandem), excluding immunoassays (e.g., ia, eia, elisa, emit, fpia) and enzymatic methods (e.g., alcohol dehydrogenase), performed without method or drug-specific calibration, without matrix-matched quality control material, or without use of stable isotope or other universally recognized internal standard(s) for each drug, drug metabolite or drug class per specimen; qualitative or quantitative, all sources, includes specimen validity testing, per day, any number of drug classes",
+  "icd10": "F12.13",
+  "diagnosis": "Cannabis abuse with withdrawal",
+  "relevant_docs": [
+   "L34645",
+   "L35006",
+   "L35724",
+   "L36029",
+   "L36393",
+   "L39611",
+   "NCD 130.5",
+   "NCD 130.6"
+  ]
+ },
+ {
+  "id": "A021",
+  "set": "code_grounded",
+  "query": "Claim for topical hyperbaric oxygen chamber, disposable (A4575) was denied as not reasonable and necessary. Diagnosis: Not Applicable (XX000). Which coverage criteria support an appeal?",
+  "hcpcs": "A4575",
+  "service": "topical hyperbaric oxygen chamber, disposable",
+  "icd10": "XX000",
+  "diagnosis": "Not Applicable",
+  "relevant_docs": [
+   "L37873"
+  ]
+ },
+ {
+  "id": "A022",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: placement and removal (if performed) of applicator into breast for intraoperative radiation therapy, add-on to primary breast procedure (C9726) billed with ICD-10 C50.211 Malignant neoplasm of upper-inner quadrant of right female breast. What does the coverage policy require?",
+  "hcpcs": "C9726",
+  "service": "placement and removal (if performed) of applicator into breast for intraoperative radiation therapy, add-on to primary breast procedure",
+  "icd10": "C50.211",
+  "diagnosis": "Malignant neoplasm of upper-inner quadrant of right female breast",
+  "relevant_docs": [
+   "L37779"
+  ]
+ },
+ {
+  "id": "A023",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied fluorodeoxyglucose f-18 fdg, diagnostic, per study dose, up to 45 millicuries (A9552) for a beneficiary with Juvenile myoclonic epilepsy, intractable, with status epilepticus (G40.B11)?",
+  "hcpcs": "A9552",
+  "service": "fluorodeoxyglucose f-18 fdg, diagnostic, per study dose, up to 45 millicuries",
+  "icd10": "G40.B11",
+  "diagnosis": "Juvenile myoclonic epilepsy, intractable, with status epilepticus",
+  "relevant_docs": [
+   "NCD 220.6.1",
+   "NCD 220.6.13",
+   "NCD 220.6.9"
+  ]
+ },
+ {
+  "id": "A024",
+  "set": "code_grounded",
+  "query": "Claim for direct skilled nursing services of a registered nurse (rn) in the home health or hospice setting, each 15 minutes (G0299) was denied as not reasonable and necessary. Which coverage criteria support an appeal?",
+  "hcpcs": "G0299",
+  "service": "direct skilled nursing services of a registered nurse (rn) in the home health or hospice setting, each 15 minutes",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "L34547",
+   "L34548",
+   "L34558",
+   "L34559",
+   "L34561",
+   "L34562",
+   "L34567"
+  ]
+ },
+ {
+  "id": "A025",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: injection, rituximab-arrx, biosimilar, (riabni), 10 mg (Q5123) billed with ICD-10 M05.431 Rheumatoid myopathy with rheumatoid arthritis of right wrist. What does the coverage policy require?",
+  "hcpcs": "Q5123",
+  "service": "injection, rituximab-arrx, biosimilar, (riabni), 10 mg",
+  "icd10": "M05.431",
+  "diagnosis": "Rheumatoid myopathy with rheumatoid arthritis of right wrist",
+  "relevant_docs": [
+   "L35026"
+  ]
+ },
+ {
+  "id": "A026",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied injection, darbepoetin alfa, 1 microgram (for esrd on dialysis) (J0882) for a beneficiary with Neoplasm of uncertain behavior of placenta (D39.2)?",
+  "hcpcs": "J0882",
+  "service": "injection, darbepoetin alfa, 1 microgram (for esrd on dialysis)",
+  "icd10": "D39.2",
+  "diagnosis": "Neoplasm of uncertain behavior of placenta",
+  "relevant_docs": [
+   "L34356",
+   "L39237",
+   "L40334",
+   "NCD 110.21"
+  ]
+ },
+ {
+  "id": "A027",
+  "set": "code_grounded",
+  "query": "Claim for magnetic resonance angiography without contrast, chest (excluding myocardium) (C8910) was denied as not reasonable and necessary. Diagnosis: Malignant neoplasm of overlapping sites of brain (C71.8). Which coverage criteria support an appeal?",
+  "hcpcs": "C8910",
+  "service": "magnetic resonance angiography without contrast, chest (excluding myocardium)",
+  "icd10": "C71.8",
+  "diagnosis": "Malignant neoplasm of overlapping sites of brain",
+  "relevant_docs": [
+   "L33633",
+   "L34424",
+   "L34865",
+   "NCD 220.2",
+   "NCD 220.3"
+  ]
+ },
+ {
+  "id": "A028",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: single energy x-ray absorptiometry (sexa) bone density study, one or more sites; appendicular skeleton (peripheral) (e.g., radius, wrist, heel) (G0130) billed with ICD-10 S32.15XA Type 2 fracture of sacrum, initial encounter for closed fracture. What does the coverage policy require?",
+  "hcpcs": "G0130",
+  "service": "single energy x-ray absorptiometry (sexa) bone density study, one or more sites; appendicular skeleton (peripheral) (e.g., radius, wrist, heel)",
+  "icd10": "S32.15XA",
+  "diagnosis": "Type 2 fracture of sacrum, initial encounter for closed fracture",
+  "relevant_docs": [
+   "L36460",
+   "L39268",
+   "NCD 150.3"
+  ]
+ },
+ {
+  "id": "A029",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied stereotactic body radiation therapy, treatment delivery, per fraction to 1 or more lesions, including image guidance and real-time positron emissions-based delivery adjustments to 1 or more lesions, entire course not to exceed 5 fractions (G0563) for a beneficiary with Malignant neoplasm of external lip, unspecified (C00.2)?",
+  "hcpcs": "G0563",
+  "service": "stereotactic body radiation therapy, treatment delivery, per fraction to 1 or more lesions, including image guidance and real-time positron emissions-based delivery adjustments to 1 or more lesions, entire course not to exceed 5 fractions",
+  "icd10": "C00.2",
+  "diagnosis": "Malignant neoplasm of external lip, unspecified",
+  "relevant_docs": [
+   "L35076"
+  ]
+ },
+ {
+  "id": "A030",
+  "set": "code_grounded",
+  "query": "Claim for iliac and/or femoral artery angiography, non-selective, bilateral or ipsilateral to catheter insertion, performed at the same time as cardiac catheterization and/or coronary angiography, includes positioning or placement of the catheter in the distal aorta or ipsilateral femoral or iliac artery, injection of dye, production of permanent images, and radiologic supervision and interpretation (list separately in addition to primary procedure) (G0278) was denied as not reasonable and necessary. Diagnosis: Cerebral infarction due to embolism of right anterior cerebral artery (I63.421). Which coverage criteria support an appeal?",
+  "hcpcs": "G0278",
+  "service": "iliac and/or femoral artery angiography, non-selective, bilateral or ipsilateral to catheter insertion, performed at the same time as cardiac catheterization and/or coronary angiography, includes positioning or placement of the catheter in the distal aorta or ipsilateral femoral or iliac artery, injection of dye, production of permanent images, and radiologic supervision and interpretation (list separately in addition to primary procedure)",
+  "icd10": "I63.421",
+  "diagnosis": "Cerebral infarction due to embolism of right anterior cerebral artery",
+  "relevant_docs": [
+   "L36767"
+  ]
+ },
+ {
+  "id": "A031",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: injection factor ix, (antihemophilic factor, recombinant), glycopegylated, (rebinyn), 1 iu (J7203) billed with ICD-10 D67 Hereditary factor IX deficiency. What does the coverage policy require?",
+  "hcpcs": "J7203",
+  "service": "injection factor ix, (antihemophilic factor, recombinant), glycopegylated, (rebinyn), 1 iu",
+  "icd10": "D67",
+  "diagnosis": "Hereditary factor IX deficiency",
+  "relevant_docs": [
+   "NCD 110.3"
+  ]
+ },
+ {
+  "id": "A032",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied direct skilled nursing services of a registered nurse (rn) in the home health or hospice setting, each 15 minutes (G0299) for a beneficiary with Other Alzheimer's disease (G30.8)?",
+  "hcpcs": "G0299",
+  "service": "direct skilled nursing services of a registered nurse (rn) in the home health or hospice setting, each 15 minutes",
+  "icd10": "G30.8",
+  "diagnosis": "Other Alzheimer's disease",
+  "relevant_docs": [
+   "L34562",
+   "L34567"
+  ]
+ },
+ {
+  "id": "A033",
+  "set": "code_grounded",
+  "query": "Claim for development testing, with interpretation and report, per standardized instrument form (G0451) was denied as not reasonable and necessary. Diagnosis: Sedative, hypnotic or anxiolytic abuse with withdrawal delirium (F13.131). Which coverage criteria support an appeal?",
+  "hcpcs": "G0451",
+  "service": "development testing, with interpretation and report, per standardized instrument form",
+  "icd10": "F13.131",
+  "diagnosis": "Sedative, hypnotic or anxiolytic abuse with withdrawal delirium",
+  "relevant_docs": [
+   "L33632",
+   "L34520",
+   "L35022",
+   "L35070",
+   "L35101"
+  ]
+ },
+ {
+  "id": "A034",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: supply of injectable contrast material for use in echocardiography, per study (A9700) billed with ICD-10 S21.441D Puncture wound with foreign body of right back wall of thorax with penetration into thoracic cavity, subsequent encounter. What does the coverage policy require?",
+  "hcpcs": "A9700",
+  "service": "supply of injectable contrast material for use in echocardiography, per study",
+  "icd10": "S21.441D",
+  "diagnosis": "Puncture wound with foreign body of right back wall of thorax with penetration into thoracic cavity, subsequent encounter",
+  "relevant_docs": [
+   "L37379"
+  ]
+ },
+ {
+  "id": "A035",
+  "set": "code_grounded",
+  "query": "What does Medicare require before it covers initial or subsequent psychiatric collaborative care management, first 30 minutes in a month of behavioral health care manager activities, in consultation with a psychiatric consultant, and directed by the treating physician or other qualified health care professional (G2214)?",
+  "hcpcs": "G2214",
+  "service": "initial or subsequent psychiatric collaborative care management, first 30 minutes in a month of behavioral health care manager activities, in consultation with a psychiatric consultant, and directed by the treating physician or other qualified health care professional",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "L37638"
+  ]
+ },
+ {
+  "id": "A036",
+  "set": "code_grounded",
+  "query": "Claim for injection procedure for sacroiliac joint; provision of anesthetic, steroid and/or other therapeutic agent, with or without arthrography (G0260) was denied as not reasonable and necessary. Diagnosis: Fusion of spine, sacral and sacrococcygeal region (M43.28). Which coverage criteria support an appeal?",
+  "hcpcs": "G0260",
+  "service": "injection procedure for sacroiliac joint; provision of anesthetic, steroid and/or other therapeutic agent, with or without arthrography",
+  "icd10": "M43.28",
+  "diagnosis": "Fusion of spine, sacral and sacrococcygeal region",
+  "relevant_docs": [
+   "L39383",
+   "L39402",
+   "L39455",
+   "L39462",
+   "L39475"
+  ]
+ },
+ {
+  "id": "A037",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: trimming of dystrophic nails, any number (G0127) billed with ICD-10 E10.3291 Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye. What does the coverage policy require?",
+  "hcpcs": "G0127",
+  "service": "trimming of dystrophic nails, any number",
+  "icd10": "E10.3291",
+  "diagnosis": "Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye",
+  "relevant_docs": [
+   "L34246",
+   "L35138",
+   "L37643",
+   "NCD 70.2.1"
+  ]
+ },
+ {
+  "id": "A038",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied drug test(s), definitive, utilizing drug identification methods able to identify individual drugs and distinguish between structural isomers (but not necessarily stereoisomers), including but not limited to gc/ms (any type, single or tandem) and lc/ms (any type, single or tandem), excluding immunoassays (e.g., ia, eia, elisa, emit, fpia) and enzymatic methods (e.g., alcohol dehydrogenase), performed without method or drug-specific calibration, without matrix-matched quality control material, or without use of stable isotope or other universally recognized internal standard(s) for each drug, drug metabolite or drug class per specimen; qualitative or quantitative, all sources, includes specimen validity testing, per day, any number of drug classes (G0659) for a beneficiary with Poisoning by caffeine, intentional self-harm, initial encounter (T43.612A)?",
+  "hcpcs": "G0659",
+  "service": "drug test(s), definitive, utilizing drug identification methods able to identify individual drugs and distinguish between structural isomers (but not necessarily stereoisomers), including but not limited to gc/ms (any type, single or tandem) and lc/ms (any type, single or tandem), excluding immunoassays (e.g., ia, eia, elisa, emit, fpia) and enzymatic methods (e.g., alcohol dehydrogenase), performed without method or drug-specific calibration, without matrix-matched quality control material, or without use of stable isotope or other universally recognized internal standard(s) for each drug, drug metabolite or drug class per specimen; qualitative or quantitative, all sources, includes specimen validity testing, per day, any number of drug classes",
+  "icd10": "T43.612A",
+  "diagnosis": "Poisoning by caffeine, intentional self-harm, initial encounter",
+  "relevant_docs": [
+   "L34645",
+   "L35006",
+   "L35724",
+   "L36029",
+   "L36393",
+   "L36668",
+   "L39611",
+   "NCD 130.5",
+   "NCD 130.6"
+  ]
+ },
+ {
+  "id": "A039",
+  "set": "code_grounded",
+  "query": "Claim for injection, voretigene neparvovec-rzyl, 1 billion vector genomes (J3398) was denied as not reasonable and necessary. Diagnosis: Pigmentary retinal dystrophy (H35.52). Which coverage criteria support an appeal?",
+  "hcpcs": "J3398",
+  "service": "injection, voretigene neparvovec-rzyl, 1 billion vector genomes",
+  "icd10": "H35.52",
+  "diagnosis": "Pigmentary retinal dystrophy",
+  "relevant_docs": [
+   "L37863"
+  ]
+ },
+ {
+  "id": "A040",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: fluorodeoxyglucose f-18 fdg, diagnostic, per study dose, up to 45 millicuries (A9552) billed with ICD-10 M86.431 Chronic osteomyelitis with draining sinus, right radius and ulna. What does the coverage policy require?",
+  "hcpcs": "A9552",
+  "service": "fluorodeoxyglucose f-18 fdg, diagnostic, per study dose, up to 45 millicuries",
+  "icd10": "M86.431",
+  "diagnosis": "Chronic osteomyelitis with draining sinus, right radius and ulna",
+  "relevant_docs": [
+   "L39521"
+  ]
+ },
+ {
+  "id": "A041",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied group psychotherapy other than of a multiple-family group, in a partial hospitalization or intensive outpatient setting, approximately 45 to 50 minutes (G0410) for a beneficiary with Claustrophobia (F40.240)?",
+  "hcpcs": "G0410",
+  "service": "group psychotherapy other than of a multiple-family group, in a partial hospitalization or intensive outpatient setting, approximately 45 to 50 minutes",
+  "icd10": "F40.240",
+  "diagnosis": "Claustrophobia",
+  "relevant_docs": [
+   "L34616",
+   "L39853",
+   "NCD 30.1"
+  ]
+ },
+ {
+  "id": "A042",
+  "set": "code_grounded",
+  "query": "Claim for injection, octreotide, depot form for intramuscular injection, 1 mg (J2353) was denied as not reasonable and necessary. Diagnosis: Poisoning by ecstasy, intentional self-harm, subsequent encounter (T43.642D). Which coverage criteria support an appeal?",
+  "hcpcs": "J2353",
+  "service": "injection, octreotide, depot form for intramuscular injection, 1 mg",
+  "icd10": "T43.642D",
+  "diagnosis": "Poisoning by ecstasy, intentional self-harm, subsequent encounter",
+  "relevant_docs": [
+   "L33438"
+  ]
+ },
+ {
+  "id": "A043",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: injection, rituximab, 10 mg (J9312) billed with ICD-10 G72.41 Inclusion body myositis [IBM]. What does the coverage policy require?",
+  "hcpcs": "J9312",
+  "service": "injection, rituximab, 10 mg",
+  "icd10": "G72.41",
+  "diagnosis": "Inclusion body myositis [IBM]",
+  "relevant_docs": [
+   "L35026",
+   "L37205",
+   "L38920",
+   "L39297"
+  ]
+ },
+ {
+  "id": "A044",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied compounded drug, not otherwise classified (J7999) for a beneficiary with Non-Hodgkin lymphoma, unspecified, lymph nodes of inguinal region and lower limb (C85.95)?",
+  "hcpcs": "J7999",
+  "service": "compounded drug, not otherwise classified",
+  "icd10": "C85.95",
+  "diagnosis": "Non-Hodgkin lymphoma, unspecified, lymph nodes of inguinal region and lower limb",
+  "relevant_docs": [
+   "L33461"
+  ]
+ },
+ {
+  "id": "A045",
+  "set": "code_grounded",
+  "query": "Claim for surgical techniques requiring use of robotic surgical system (list separately in addition to code for primary procedure) (S2900) was denied as not reasonable and necessary. Diagnosis: Nondisplaced apophyseal fracture of left femur, initial encounter for closed fracture (S72.135A). Which coverage criteria support an appeal?",
+  "hcpcs": "S2900",
+  "service": "surgical techniques requiring use of robotic surgical system (list separately in addition to code for primary procedure)",
+  "icd10": "S72.135A",
+  "diagnosis": "Nondisplaced apophyseal fracture of left femur, initial encounter for closed fracture",
+  "relevant_docs": [
+   "L40232"
+  ]
+ },
+ {
+  "id": "A046",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: therapeutic procedures to improve respiratory function or increase strength or endurance of respiratory muscles, two or more individuals (includes monitoring) (G0239) billed with ICD-10 B44.81 Allergic bronchopulmonary aspergillosis. What does the coverage policy require?",
+  "hcpcs": "G0239",
+  "service": "therapeutic procedures to improve respiratory function or increase strength or endurance of respiratory muscles, two or more individuals (includes monitoring)",
+  "icd10": "B44.81",
+  "diagnosis": "Allergic bronchopulmonary aspergillosis",
+  "relevant_docs": [
+   "L34149",
+   "L34430",
+   "NCD 240.7",
+   "NCD 240.8"
+  ]
+ },
+ {
+  "id": "A047",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied open implantation of hypoglossal nerve neurostimulator array and pulse generator, not requiring insertion of a separate distal respiratory sensor electrode or electrode array (C8007) for a beneficiary with Body mass index [BMI] 29.0-29.9, adult (Z68.29)?",
+  "hcpcs": "C8007",
+  "service": "open implantation of hypoglossal nerve neurostimulator array and pulse generator, not requiring insertion of a separate distal respiratory sensor electrode or electrode array",
+  "icd10": "Z68.29",
+  "diagnosis": "Body mass index [BMI] 29.0-29.9, adult",
+  "relevant_docs": [
+   "L35490",
+   "L36839",
+   "L38276",
+   "L38310",
+   "L38528",
+   "NCD 160.7",
+   "NCD 240.4",
+   "NCD 240.4.1"
+  ]
+ },
+ {
+  "id": "A048",
+  "set": "code_grounded",
+  "query": "Claim for hyaluronan or derivative, synvisc or synvisc-one, for intra-articular injection, 1 mg (J7325) was denied as not reasonable and necessary. Diagnosis: Unilateral primary osteoarthritis, right knee (M17.11). Which coverage criteria support an appeal?",
+  "hcpcs": "J7325",
+  "service": "hyaluronan or derivative, synvisc or synvisc-one, for intra-articular injection, 1 mg",
+  "icd10": "M17.11",
+  "diagnosis": "Unilateral primary osteoarthritis, right knee",
+  "relevant_docs": [
+   "L33394",
+   "L39260",
+   "L39529"
+  ]
+ },
+ {
+  "id": "A049",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: colorectal cancer screening; colonoscopy on individual at high risk (G0105) billed with ICD-10 Z80.0 Family history of malignant neoplasm of digestive organs. What does the coverage policy require?",
+  "hcpcs": "G0105",
+  "service": "colorectal cancer screening; colonoscopy on individual at high risk",
+  "icd10": "Z80.0",
+  "diagnosis": "Family history of malignant neoplasm of digestive organs",
+  "relevant_docs": [
+   "L34454"
+  ]
+ },
+ {
+  "id": "A050",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied trimming of dystrophic nails, any number (G0127) for a beneficiary with Unspecified atherosclerosis of native arteries of extremities, right leg (I70.201)?",
+  "hcpcs": "G0127",
+  "service": "trimming of dystrophic nails, any number",
+  "icd10": "I70.201",
+  "diagnosis": "Unspecified atherosclerosis of native arteries of extremities, right leg",
+  "relevant_docs": [
+   "L33636",
+   "L33941",
+   "L35138",
+   "L37643",
+   "NCD 70.2.1"
+  ]
+ },
+ {
+  "id": "A051",
+  "set": "code_grounded",
+  "query": "Claim for transesophageal echocardiography (tee) with contrast, or without contrast followed by with contrast, for monitoring purposes, including probe placement, real time 2-dimensional image acquisition and interpretation leading to ongoing (continuous) assessment of (dynamically changing) cardiac pumping function and to therapeutic measures on an immediate time basis (C8927) was denied as not reasonable and necessary. Diagnosis: Sepsis due to other specified staphylococcus (A41.1). Which coverage criteria support an appeal?",
+  "hcpcs": "C8927",
+  "service": "transesophageal echocardiography (tee) with contrast, or without contrast followed by with contrast, for monitoring purposes, including probe placement, real time 2-dimensional image acquisition and interpretation leading to ongoing (continuous) assessment of (dynamically changing) cardiac pumping function and to therapeutic measures on an immediate time basis",
+  "icd10": "A41.1",
+  "diagnosis": "Sepsis due to other specified staphylococcus",
+  "relevant_docs": [
+   "L33579",
+   "L34337",
+   "L35016",
+   "NCD 220.5"
+  ]
+ },
+ {
+  "id": "A052",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: probe, image-guided, robotic, waterjet ablation (C2596) billed with ICD-10 N40.1 Benign prostatic hyperplasia with lower urinary tract symptoms. What does the coverage policy require?",
+  "hcpcs": "C2596",
+  "service": "probe, image-guided, robotic, waterjet ablation",
+  "icd10": "N40.1",
+  "diagnosis": "Benign prostatic hyperplasia with lower urinary tract symptoms",
+  "relevant_docs": [
+   "L35490",
+   "L38367",
+   "L38378",
+   "L38549",
+   "L38682",
+   "L38705",
+   "L38712",
+   "L38726"
+  ]
+ },
+ {
+  "id": "A053",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied occupational therapy services requiring the skills of a qualified occupational therapist, furnished as a component of a partial hospitalization or intensive outpatient treatment program, per session (45 minutes or more) (G0129) for a beneficiary with Inhalant dependence with intoxication delirium (F18.221)?",
+  "hcpcs": "G0129",
+  "service": "occupational therapy services requiring the skills of a qualified occupational therapist, furnished as a component of a partial hospitalization or intensive outpatient treatment program, per session (45 minutes or more)",
+  "icd10": "F18.221",
+  "diagnosis": "Inhalant dependence with intoxication delirium",
+  "relevant_docs": [
+   "L34196",
+   "NCD 160.25",
+   "NCD 170.1",
+   "NCD 70.1"
+  ]
+ },
+ {
+  "id": "A054",
+  "set": "code_grounded",
+  "query": "Claim for removal of impacted cerumen (one or both ears) by physician on same date of service as audiologic function testing (G0268) was denied as not reasonable and necessary. Diagnosis: Impacted cerumen, bilateral (H61.23). Which coverage criteria support an appeal?",
+  "hcpcs": "G0268",
+  "service": "removal of impacted cerumen (one or both ears) by physician on same date of service as audiologic function testing",
+  "icd10": "H61.23",
+  "diagnosis": "Impacted cerumen, bilateral",
+  "relevant_docs": [
+   "L33945"
+  ]
+ },
+ {
+  "id": "A055",
+  "set": "code_grounded",
+  "query": "What does Medicare require before it covers direct skilled nursing services of a registered nurse (rn) in the home health or hospice setting, each 15 minutes (G0299)?",
+  "hcpcs": "G0299",
+  "service": "direct skilled nursing services of a registered nurse (rn) in the home health or hospice setting, each 15 minutes",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "L34547",
+   "L34548",
+   "L34558",
+   "L34559",
+   "L34561",
+   "L34562",
+   "L34567"
+  ]
+ },
+ {
+  "id": "A056",
+  "set": "code_grounded",
+  "query": "Claim for prolotherapy (M0076) was denied as not reasonable and necessary. Which coverage criteria support an appeal?",
+  "hcpcs": "M0076",
+  "service": "prolotherapy",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "L38745",
+   "L38937",
+   "L39023",
+   "L39058",
+   "L39068",
+   "L39071",
+   "NCD 270.3"
+  ]
+ },
+ {
+  "id": "A057",
+  "set": "code_grounded",
+  "query": "Claim for services performed by an occupational therapist assistant in the home health setting in the delivery of a safe and effective occupational therapy maintenance program, each 15 minutes (G2169) was denied as not reasonable and necessary. Diagnosis: Laceration with foreign body of abdominal wall unspecified flank without penetration into peritoneal cavity, subsequent encounter (S31.12AD). Which coverage criteria support an appeal?",
+  "hcpcs": "G2169",
+  "service": "services performed by an occupational therapist assistant in the home health setting in the delivery of a safe and effective occupational therapy maintenance program, each 15 minutes",
+  "icd10": "S31.12AD",
+  "diagnosis": "Laceration with foreign body of abdominal wall unspecified flank without penetration into peritoneal cavity, subsequent encounter",
+  "relevant_docs": [
+   "L34560",
+   "NCD 160.15",
+   "NCD 160.2"
+  ]
+ },
+ {
+  "id": "A058",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: prescription drug, oral, non chemotherapeutic, nos (J8499) billed with ICD-10 D69.3 Immune thrombocytopenic purpura. What does the coverage policy require?",
+  "hcpcs": "J8499",
+  "service": "prescription drug, oral, non chemotherapeutic, nos",
+  "icd10": "D69.3",
+  "diagnosis": "Immune thrombocytopenic purpura",
+  "relevant_docs": [
+   "L38268"
+  ]
+ },
+ {
+  "id": "A059",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied injection, epoetin alfa-epbx, biosimilar, (retacrit) (for esrd on dialysis), 100 units (Q5105) for a beneficiary with Sebaceous cell carcinoma of skin of left upper eyelid, including canthus (C44.1391)?",
+  "hcpcs": "Q5105",
+  "service": "injection, epoetin alfa-epbx, biosimilar, (retacrit) (for esrd on dialysis), 100 units",
+  "icd10": "C44.1391",
+  "diagnosis": "Sebaceous cell carcinoma of skin of left upper eyelid, including canthus",
+  "relevant_docs": [
+   "L39237",
+   "L40334",
+   "NCD 110.21"
+  ]
+ },
+ {
+  "id": "A060",
+  "set": "code_grounded",
+  "query": "Claim for training and educational services related to the care and treatment of patient's disabling mental health problems per session (45 minutes or more) (G0177) was denied as not reasonable and necessary. Diagnosis: Major depressive disorder, recurrent severe without psychotic features (F33.2). Which coverage criteria support an appeal?",
+  "hcpcs": "G0177",
+  "service": "training and educational services related to the care and treatment of patient's disabling mental health problems per session (45 minutes or more)",
+  "icd10": "F33.2",
+  "diagnosis": "Major depressive disorder, recurrent severe without psychotic features",
+  "relevant_docs": [
+   "L33626",
+   "L37633"
+  ]
+ },
+ {
+  "id": "A061",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: sipuleucel-t, minimum of 50 million autologous cd54+ cells activated with pap-gm-csf, including leukapheresis and all other preparatory procedures, per infusion (Q2043) billed with ICD-10 C79.11 Secondary malignant neoplasm of bladder. What does the coverage policy require?",
+  "hcpcs": "Q2043",
+  "service": "sipuleucel-t, minimum of 50 million autologous cd54+ cells activated with pap-gm-csf, including leukapheresis and all other preparatory procedures, per infusion",
+  "icd10": "C79.11",
+  "diagnosis": "Secondary malignant neoplasm of bladder",
+  "relevant_docs": [
+   "NCD 110.22"
+  ]
+ },
+ {
+  "id": "A062",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied iliac and/or femoral artery angiography, non-selective, bilateral or ipsilateral to catheter insertion, performed at the same time as cardiac catheterization and/or coronary angiography, includes positioning or placement of the catheter in the distal aorta or ipsilateral femoral or iliac artery, injection of dye, production of permanent images, and radiologic supervision and interpretation (list separately in addition to primary procedure) (G0278) for a beneficiary with Hurler-Scheie syndrome (E76.02)?",
+  "hcpcs": "G0278",
+  "service": "iliac and/or femoral artery angiography, non-selective, bilateral or ipsilateral to catheter insertion, performed at the same time as cardiac catheterization and/or coronary angiography, includes positioning or placement of the catheter in the distal aorta or ipsilateral femoral or iliac artery, injection of dye, production of permanent images, and radiologic supervision and interpretation (list separately in addition to primary procedure)",
+  "icd10": "E76.02",
+  "diagnosis": "Hurler-Scheie syndrome",
+  "relevant_docs": [
+   "L33557",
+   "NCD 20.25"
+  ]
+ },
+ {
+  "id": "A063",
+  "set": "code_grounded",
+  "query": "Claim for injection, immune globulin, (octagam), intravenous, non-lyophilized (e.g., liquid), 500 mg (J1568) was denied as not reasonable and necessary. Diagnosis: Other pemphigoid (L12.8). Which coverage criteria support an appeal?",
+  "hcpcs": "J1568",
+  "service": "injection, immune globulin, (octagam), intravenous, non-lyophilized (e.g., liquid), 500 mg",
+  "icd10": "L12.8",
+  "diagnosis": "Other pemphigoid",
+  "relevant_docs": [
+   "L34007",
+   "L34580",
+   "L34771",
+   "L35093",
+   "L35891",
+   "L39314",
+   "NCD 250.3"
+  ]
+ },
+ {
+  "id": "A064",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: injection, iron-based magnetic resonance contrast agent, per ml (Q9953) billed with ICD-10 S32.474G Nondisplaced fracture of medial wall of right acetabulum, subsequent encounter for fracture with delayed healing. What does the coverage policy require?",
+  "hcpcs": "Q9953",
+  "service": "injection, iron-based magnetic resonance contrast agent, per ml",
+  "icd10": "S32.474G",
+  "diagnosis": "Nondisplaced fracture of medial wall of right acetabulum, subsequent encounter for fracture with delayed healing",
+  "relevant_docs": [
+   "L34220",
+   "NCD 220.1",
+   "NCD 220.2"
+  ]
+ },
+ {
+  "id": "A065",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied therapeutic procedures to improve respiratory function or increase strength or endurance of respiratory muscles, two or more individuals (includes monitoring) (G0239) for a beneficiary with Puncture wound with foreign body of right front wall of thorax with penetration into thoracic cavity, sequela (S21.341S)?",
+  "hcpcs": "G0239",
+  "service": "therapeutic procedures to improve respiratory function or increase strength or endurance of respiratory muscles, two or more individuals (includes monitoring)",
+  "icd10": "S21.341S",
+  "diagnosis": "Puncture wound with foreign body of right front wall of thorax with penetration into thoracic cavity, sequela",
+  "relevant_docs": [
+   "L34149",
+   "L34430",
+   "NCD 240.7",
+   "NCD 240.8"
+  ]
+ },
+ {
+  "id": "A066",
+  "set": "code_grounded",
+  "query": "Claim for implantable neurostimulator electrode, each (L8680) was denied as not reasonable and necessary. Diagnosis: Not Applicable (XX000). Which coverage criteria support an appeal?",
+  "hcpcs": "L8680",
+  "service": "implantable neurostimulator electrode, each",
+  "icd10": "XX000",
+  "diagnosis": "Not Applicable",
+  "relevant_docs": [
+   "L37632"
+  ]
+ },
+ {
+  "id": "A067",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: technetium tc-99m pertechnetate, diagnostic, per millicurie (A9512) billed with ICD-10 I25.759 Atherosclerosis of native coronary artery of transplanted heart with unspecified angina pectoris. What does the coverage policy require?",
+  "hcpcs": "A9512",
+  "service": "technetium tc-99m pertechnetate, diagnostic, per millicurie",
+  "icd10": "I25.759",
+  "diagnosis": "Atherosclerosis of native coronary artery of transplanted heart with unspecified angina pectoris",
+  "relevant_docs": [
+   "L33560"
+  ]
+ },
+ {
+  "id": "A068",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied injection, infliximab-dyyb, biosimilar, (inflectra), 10 mg (Q5103) for a beneficiary with Reiter's disease, left wrist (M02.332)?",
+  "hcpcs": "Q5103",
+  "service": "injection, infliximab-dyyb, biosimilar, (inflectra), 10 mg",
+  "icd10": "M02.332",
+  "diagnosis": "Reiter's disease, left wrist",
+  "relevant_docs": [
+   "L35677"
+  ]
+ },
+ {
+  "id": "A069",
+  "set": "code_grounded",
+  "query": "Claim for magnetic resonance imaging with contrast, breast; bilateral (C8906) was denied as not reasonable and necessary. Diagnosis: Malignant neoplasm of upper-outer quadrant of left male breast (C50.422). Which coverage criteria support an appeal?",
+  "hcpcs": "C8906",
+  "service": "magnetic resonance imaging with contrast, breast; bilateral",
+  "icd10": "C50.422",
+  "diagnosis": "Malignant neoplasm of upper-outer quadrant of left male breast",
+  "relevant_docs": [
+   "L33585",
+   "L33950",
+   "NCD 220.13",
+   "NCD 220.2",
+   "NCD 220.4",
+   "NCD 220.5"
+  ]
+ },
+ {
+  "id": "A070",
+  "set": "code_grounded",
+  "query": "Claim for alkaline battery for use with cochlear implant device, any size, replacement, each (L8622) was denied as not reasonable and necessary. Which coverage criteria support an appeal?",
+  "hcpcs": "L8622",
+  "service": "alkaline battery for use with cochlear implant device, any size, replacement, each",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "NCD 50.3"
+  ]
+ },
+ {
+  "id": "A071",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied injection, immune globulin, (octagam), intravenous, non-lyophilized (e.g., liquid), 500 mg (J1568) for a beneficiary with Other acquired epidermolysis bullosa (L12.35)?",
+  "hcpcs": "J1568",
+  "service": "injection, immune globulin, (octagam), intravenous, non-lyophilized (e.g., liquid), 500 mg",
+  "icd10": "L12.35",
+  "diagnosis": "Other acquired epidermolysis bullosa",
+  "relevant_docs": [
+   "L34007",
+   "L34771",
+   "L35093",
+   "NCD 250.3"
+  ]
+ },
+ {
+  "id": "A072",
+  "set": "code_grounded",
+  "query": "Claim for activity therapy, such as music, dance, art or play therapies not for recreation, related to the care and treatment of patient's disabling mental health problems, per session (45 minutes or more) (G0176) was denied as not reasonable and necessary. Diagnosis: Mood disorder due to known physiological condition with depressive features (F06.31). Which coverage criteria support an appeal?",
+  "hcpcs": "G0176",
+  "service": "activity therapy, such as music, dance, art or play therapies not for recreation, related to the care and treatment of patient's disabling mental health problems, per session (45 minutes or more)",
+  "icd10": "F06.31",
+  "diagnosis": "Mood disorder due to known physiological condition with depressive features",
+  "relevant_docs": [
+   "L33626",
+   "L37633"
+  ]
+ },
+ {
+  "id": "A073",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: hospital observation service, per hour (G0378) billed with ICD-10 XX000 Not Applicable. What does the coverage policy require?",
+  "hcpcs": "G0378",
+  "service": "hospital observation service, per hour",
+  "icd10": "XX000",
+  "diagnosis": "Not Applicable",
+  "relevant_docs": [
+   "L34552"
+  ]
+ },
+ {
+  "id": "A074",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied injection, dipyridamole, per 10 mg (J1245) for a beneficiary with Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye (E10.3212)?",
+  "hcpcs": "J1245",
+  "service": "injection, dipyridamole, per 10 mg",
+  "icd10": "E10.3212",
+  "diagnosis": "Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye",
+  "relevant_docs": [
+   "L34324",
+   "NCD 20.10"
+  ]
+ },
+ {
+  "id": "A075",
+  "set": "code_grounded",
+  "query": "Claim for injection, methotrexate sodium, 50 mg (J9260) was denied as not reasonable and necessary. Diagnosis: Plantar wart (B07.0). Which coverage criteria support an appeal?",
+  "hcpcs": "J9260",
+  "service": "injection, methotrexate sodium, 50 mg",
+  "icd10": "B07.0",
+  "diagnosis": "Plantar wart",
+  "relevant_docs": [
+   "L37205"
+  ]
+ },
+ {
+  "id": "A076",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: revascularization, endovascular, open or percutaneous, tibial/peroneal artery(ies); with intravascular lithotripsy, and transluminal stent placement(s), includes angioplasty within the same vessel(s), when performed (C9773) billed with ICD-10 I70.493 Other atherosclerosis of autologous vein bypass graft(s) of the extremities, bilateral legs. What does the coverage policy require?",
+  "hcpcs": "C9773",
+  "service": "revascularization, endovascular, open or percutaneous, tibial/peroneal artery(ies); with intravascular lithotripsy, and transluminal stent placement(s), includes angioplasty within the same vessel(s), when performed",
+  "icd10": "I70.493",
+  "diagnosis": "Other atherosclerosis of autologous vein bypass graft(s) of the extremities, bilateral legs",
+  "relevant_docs": [
+   "L40228",
+   "NCD 20.7"
+  ]
+ },
+ {
+  "id": "A077",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied magnetic resonance imaging with contrast, breast; bilateral (C8906) for a beneficiary with Malignant neoplasm of lower-outer quadrant of left male breast (C50.522)?",
+  "hcpcs": "C8906",
+  "service": "magnetic resonance imaging with contrast, breast; bilateral",
+  "icd10": "C50.522",
+  "diagnosis": "Malignant neoplasm of lower-outer quadrant of left male breast",
+  "relevant_docs": [
+   "L33585",
+   "L33950",
+   "NCD 220.13",
+   "NCD 220.2",
+   "NCD 220.4",
+   "NCD 220.5"
+  ]
+ },
+ {
+  "id": "A078",
+  "set": "code_grounded",
+  "query": "Claim for injection, darbepoetin alfa, 1 microgram (for esrd on dialysis) (J0882) was denied as not reasonable and necessary. Diagnosis: Rheumatoid polyneuropathy with rheumatoid arthritis of right knee (M05.561). Which coverage criteria support an appeal?",
+  "hcpcs": "J0882",
+  "service": "injection, darbepoetin alfa, 1 microgram (for esrd on dialysis)",
+  "icd10": "M05.561",
+  "diagnosis": "Rheumatoid polyneuropathy with rheumatoid arthritis of right knee",
+  "relevant_docs": [
+   "L34356",
+   "L34633",
+   "L40334",
+   "NCD 110.21"
+  ]
+ },
+ {
+  "id": "A079",
+  "set": "code_grounded",
+  "query": "What does Medicare require before it covers coretext or protext, per cc (Q4246)?",
+  "hcpcs": "Q4246",
+  "service": "coretext or protext, per cc",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "L39116",
+   "L39128",
+   "L39139",
+   "L39575",
+   "L39624",
+   "L39877",
+   "L39879"
+  ]
+ },
+ {
+  "id": "A080",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied injection, immune globulin, (gammagard liquid/gammagard liquid erc), 500 mg (J1569) for a beneficiary with Laceration of other muscle(s) and tendon(s) at lower leg level, right leg, initial encounter (S86.821A)?",
+  "hcpcs": "J1569",
+  "service": "injection, immune globulin, (gammagard liquid/gammagard liquid erc), 500 mg",
+  "icd10": "S86.821A",
+  "diagnosis": "Laceration of other muscle(s) and tendon(s) at lower leg level, right leg, initial encounter",
+  "relevant_docs": [
+   "L34771",
+   "NCD 250.3"
+  ]
+ },
+ {
+  "id": "A081",
+  "set": "code_grounded",
+  "query": "Claim for electromagnetic therapy, to one or more areas for chronic stage iii and stage iv pressure ulcers, arterial ulcers, diabetic ulcers and venous stasis ulcers not demonstrating measurable signs of healing after 30 days of conventional care as part of a therapy plan of care (G0329) was denied as not reasonable and necessary. Diagnosis: Benign paroxysmal vertigo, right ear (H81.11). Which coverage criteria support an appeal?",
+  "hcpcs": "G0329",
+  "service": "electromagnetic therapy, to one or more areas for chronic stage iii and stage iv pressure ulcers, arterial ulcers, diabetic ulcers and venous stasis ulcers not demonstrating measurable signs of healing after 30 days of conventional care as part of a therapy plan of care",
+  "icd10": "H81.11",
+  "diagnosis": "Benign paroxysmal vertigo, right ear",
+  "relevant_docs": [
+   "L33631",
+   "L33942",
+   "L34427",
+   "L34428",
+   "L34564",
+   "NCD 150.5",
+   "NCD 150.8",
+   "NCD 160.12",
+   "NCD 160.13",
+   "NCD 160.15",
+   "NCD 160.16",
+   "NCD 160.2",
+   "NCD 160.27",
+   "NCD 160.7",
+   "NCD 160.7.1",
+   "NCD 170.1",
+   "NCD 230.18",
+   "NCD 230.8",
+   "NCD 250.1",
+   "NCD 270.1",
+   "NCD 270.2",
+   "NCD 270.3",
+   "NCD 270.4",
+   "NCD 270.5",
+   "NCD 270.6",
+   "NCD 280.3",
+   "NCD 30.1"
+  ]
+ },
+ {
+  "id": "A082",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: injection, immune globulin (panzyga), intravenous, non-lyophilized (e.g., liquid), 500 mg (J1576) billed with ICD-10 D83.1 Common variable immunodeficiency with predominant immunoregulatory T-cell disorders. What does the coverage policy require?",
+  "hcpcs": "J1576",
+  "service": "injection, immune globulin (panzyga), intravenous, non-lyophilized (e.g., liquid), 500 mg",
+  "icd10": "D83.1",
+  "diagnosis": "Common variable immunodeficiency with predominant immunoregulatory T-cell disorders",
+  "relevant_docs": [
+   "L34007",
+   "L34314",
+   "L34580",
+   "L35093",
+   "L39314",
+   "NCD 250.3"
+  ]
+ },
+ {
+  "id": "A083",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied cdc 2019 novel coronavirus (2019-ncov) real-time rt-pcr diagnostic panel (U0001) for a beneficiary with Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene (E11.52)?",
+  "hcpcs": "U0001",
+  "service": "cdc 2019 novel coronavirus (2019-ncov) real-time rt-pcr diagnostic panel",
+  "icd10": "E11.52",
+  "diagnosis": "Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene",
+  "relevant_docs": [
+   "L38988",
+   "L39001",
+   "L39038",
+   "L39044",
+   "NCD 190.14",
+   "NCD 210.10",
+   "NCD 210.13",
+   "NCD 210.2.1",
+   "NCD 210.6",
+   "NCD 210.7"
+  ]
+ },
+ {
+  "id": "A084",
+  "set": "code_grounded",
+  "query": "Claim for injection, immune globulin (asceniv), 500 mg (J1554) was denied as not reasonable and necessary. Diagnosis: Severe combined immunodeficiency [SCID] with low T- and B-cell numbers (D81.1). Which coverage criteria support an appeal?",
+  "hcpcs": "J1554",
+  "service": "injection, immune globulin (asceniv), 500 mg",
+  "icd10": "D81.1",
+  "diagnosis": "Severe combined immunodeficiency [SCID] with low T- and B-cell numbers",
+  "relevant_docs": [
+   "L34007",
+   "L34314",
+   "L34580",
+   "L34771",
+   "L35093",
+   "L39314",
+   "NCD 250.3"
+  ]
+ },
+ {
+  "id": "A085",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: insertion of new or replacement of permanent pacemaker with ventricular transvenous electrode(s), with insertion of pacing electrode, cardiac venous system, for left ventricular pacing, at time of insertion of implantable defibrillator or pacemaker pulse generator (e.g., for upgrade to dual chamber system) (C7538) billed with ICD-10 Z76.82 Awaiting organ transplant status. What does the coverage policy require?",
+  "hcpcs": "C7538",
+  "service": "insertion of new or replacement of permanent pacemaker with ventricular transvenous electrode(s), with insertion of pacing electrode, cardiac venous system, for left ventricular pacing, at time of insertion of implantable defibrillator or pacemaker pulse generator (e.g., for upgrade to dual chamber system)",
+  "icd10": "Z76.82",
+  "diagnosis": "Awaiting organ transplant status",
+  "relevant_docs": [
+   "NCD 20.4"
+  ]
+ },
+ {
+  "id": "A086",
+  "set": "code_grounded",
+  "query": "Claim for provision of test materials and equipment for home inr monitoring of patient with either mechanical heart valve(s), chronic atrial fibrillation, or venous thromboembolism who meets medicare coverage criteria; includes: provision of materials for use in the home and reporting of test results to physician; testing not occurring more frequently than once a week; testing materials, billing units of service include 4 tests (G0249) was denied as not reasonable and necessary. Which coverage criteria support an appeal?",
+  "hcpcs": "G0249",
+  "service": "provision of test materials and equipment for home inr monitoring of patient with either mechanical heart valve(s), chronic atrial fibrillation, or venous thromboembolism who meets medicare coverage criteria; includes: provision of materials for use in the home and reporting of test results to physician; testing not occurring more frequently than once a week; testing materials, billing units of service include 4 tests",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "NCD 190.11"
+  ]
+ },
+ {
+  "id": "A087",
+  "set": "code_grounded",
+  "query": "Claim for adapter/extension, pacing lead or neurostimulator lead (implantable) (C1883) was denied as not reasonable and necessary. Diagnosis: Interstitial cystitis (chronic) with hematuria (N30.11). Which coverage criteria support an appeal?",
+  "hcpcs": "C1883",
+  "service": "adapter/extension, pacing lead or neurostimulator lead (implantable)",
+  "icd10": "N30.11",
+  "diagnosis": "Interstitial cystitis (chronic) with hematuria",
+  "relevant_docs": [
+   "L39543",
+   "NCD 230.18"
+  ]
+ },
+ {
+  "id": "A088",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: molecular pathology procedure; physician interpretation and report (G0452) billed with ICD-10 XX000 Not Applicable. What does the coverage policy require?",
+  "hcpcs": "G0452",
+  "service": "molecular pathology procedure; physician interpretation and report",
+  "icd10": "XX000",
+  "diagnosis": "Not Applicable",
+  "relevant_docs": [
+   "L34519",
+   "L39367"
+  ]
+ },
+ {
+  "id": "A089",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied image-guided robotic linear accelerator-based stereotactic radiosurgery, complete course of therapy in one session or first session of fractionated treatment (G0339) for a beneficiary with Malignant neoplasm of cerebellum (C71.6)?",
+  "hcpcs": "G0339",
+  "service": "image-guided robotic linear accelerator-based stereotactic radiosurgery, complete course of therapy in one session or first session of fractionated treatment",
+  "icd10": "C71.6",
+  "diagnosis": "Malignant neoplasm of cerebellum",
+  "relevant_docs": [
+   "L35076",
+   "L39553"
+  ]
+ },
+ {
+  "id": "A090",
+  "set": "code_grounded",
+  "query": "Claim for removal of hypoglossal nerve neurostimulator array and pulse generator (C8009) was denied as not reasonable and necessary. Diagnosis: Body mass index [BMI] 21.0-21.9, adult (Z68.21). Which coverage criteria support an appeal?",
+  "hcpcs": "C8009",
+  "service": "removal of hypoglossal nerve neurostimulator array and pulse generator",
+  "icd10": "Z68.21",
+  "diagnosis": "Body mass index [BMI] 21.0-21.9, adult",
+  "relevant_docs": [
+   "L35490",
+   "L36839",
+   "L38276",
+   "L38310",
+   "L38528",
+   "NCD 160.7",
+   "NCD 240.4",
+   "NCD 240.4.1"
+  ]
+ },
+ {
+  "id": "A091",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: patients with clinical indications for imaging of the head: temporal headaches in patients over 55 years of age (G2192) billed with ICD-10 S06.2X0D Diffuse traumatic brain injury without loss of consciousness, subsequent encounter. What does the coverage policy require?",
+  "hcpcs": "G2192",
+  "service": "patients with clinical indications for imaging of the head: temporal headaches in patients over 55 years of age",
+  "icd10": "S06.2X0D",
+  "diagnosis": "Diffuse traumatic brain injury without loss of consciousness, subsequent encounter",
+  "relevant_docs": [
+   "L34417"
+  ]
+ },
+ {
+  "id": "A092",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied electrical stimulation (unattended), to one or more areas for indication(s) other than wound care, as part of a therapy plan of care (G0283) for a beneficiary with Salter-Harris Type II physeal fracture of upper end of radius, right arm, subsequent encounter for fracture with delayed healing (S59.121G)?",
+  "hcpcs": "G0283",
+  "service": "electrical stimulation (unattended), to one or more areas for indication(s) other than wound care, as part of a therapy plan of care",
+  "icd10": "S59.121G",
+  "diagnosis": "Salter-Harris Type II physeal fracture of upper end of radius, right arm, subsequent encounter for fracture with delayed healing",
+  "relevant_docs": [
+   "L34428",
+   "NCD 160.12",
+   "NCD 160.15",
+   "NCD 160.2",
+   "NCD 230.8",
+   "NCD 270.1"
+  ]
+ },
+ {
+  "id": "A093",
+  "set": "code_grounded",
+  "query": "Claim for services performed by a qualified speech-language pathologist, in the home health setting, in the establishment or delivery of a safe and effective speech-language pathology maintenance program, each 15 minutes (G0161) was denied as not reasonable and necessary. Diagnosis: Other feeding disorders of infancy and early childhood (F98.29). Which coverage criteria support an appeal?",
+  "hcpcs": "G0161",
+  "service": "services performed by a qualified speech-language pathologist, in the home health setting, in the establishment or delivery of a safe and effective speech-language pathology maintenance program, each 15 minutes",
+  "icd10": "F98.29",
+  "diagnosis": "Other feeding disorders of infancy and early childhood",
+  "relevant_docs": [
+   "L34563"
+  ]
+ },
+ {
+  "id": "A094",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: injection, testosterone enanthate, 1 mg (J3121) billed with ICD-10 Q53.02 Ectopic testes, bilateral. What does the coverage policy require?",
+  "hcpcs": "J3121",
+  "service": "injection, testosterone enanthate, 1 mg",
+  "icd10": "Q53.02",
+  "diagnosis": "Ectopic testes, bilateral",
+  "relevant_docs": [
+   "L39086"
+  ]
+ },
+ {
+  "id": "A095",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied continuous intraoperative neurophysiology monitoring, from outside the operating room (remote or nearby), per patient, (attention directed exclusively to one patient) each 15 minutes (list in addition to primary procedure) (G0453) for a beneficiary with Cerebral infarction due to unspecified occlusion or stenosis of left vertebral artery (I63.212)?",
+  "hcpcs": "G0453",
+  "service": "continuous intraoperative neurophysiology monitoring, from outside the operating room (remote or nearby), per patient, (attention directed exclusively to one patient) each 15 minutes (list in addition to primary procedure)",
+  "icd10": "I63.212",
+  "diagnosis": "Cerebral infarction due to unspecified occlusion or stenosis of left vertebral artery",
+  "relevant_docs": [
+   "L34623",
+   "L35003"
+  ]
+ },
+ {
+  "id": "A096",
+  "set": "code_grounded",
+  "query": "Claim for oral device/appliance used to reduce upper airway collapsibility, adjustable or non-adjustable, custom fabricated, includes fitting and adjustment (E0486) was denied as not reasonable and necessary. Which coverage criteria support an appeal?",
+  "hcpcs": "E0486",
+  "service": "oral device/appliance used to reduce upper airway collapsibility, adjustable or non-adjustable, custom fabricated, includes fitting and adjustment",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "L33428"
+  ]
+ },
+ {
+  "id": "A097",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: therapeutic procedures to improve respiratory function, other than described by g0237, one on one, face to face, per 15 minutes (includes monitoring) (G0238) billed with ICD-10 J4B Pulmonary mycetoma. What does the coverage policy require?",
+  "hcpcs": "G0238",
+  "service": "therapeutic procedures to improve respiratory function, other than described by g0237, one on one, face to face, per 15 minutes (includes monitoring)",
+  "icd10": "J4B",
+  "diagnosis": "Pulmonary mycetoma",
+  "relevant_docs": [
+   "NCD 240.8"
+  ]
+ },
+ {
+  "id": "A098",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied development testing, with interpretation and report, per standardized instrument form (G0451) for a beneficiary with Inhalant abuse with inhalant-induced psychotic disorder, unspecified (F18.159)?",
+  "hcpcs": "G0451",
+  "service": "development testing, with interpretation and report, per standardized instrument form",
+  "icd10": "F18.159",
+  "diagnosis": "Inhalant abuse with inhalant-induced psychotic disorder, unspecified",
+  "relevant_docs": [
+   "L33632",
+   "L34520",
+   "L35022",
+   "L35070",
+   "L35101"
+  ]
+ },
+ {
+  "id": "A099",
+  "set": "code_grounded",
+  "query": "What does Medicare require before it covers molecular pathology procedure; physician interpretation and report (G0452)?",
+  "hcpcs": "G0452",
+  "service": "molecular pathology procedure; physician interpretation and report",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "L34519",
+   "L35062",
+   "L39365",
+   "L39367"
+  ]
+ },
+ {
+  "id": "A100",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: safety planning interventions, each 20 minutes personally performed by the billing practitioner, including assisting the patient in the identification of the following personalized elements of a safety plan: recognizing warning signs of an impending suicidal or substance use-related crisis; employing internal coping strategies; utilizing social contacts and social settings as a means of distraction from suicidal thoughts or risky substance use; utilizing family members, significant others, caregivers, and/or friends to help resolve the crisis; contacting mental health or substance use disorder professionals or agencies; and making the environment safe (G0560) billed with ICD-10 F16.11 Hallucinogen abuse, in remission. What does the coverage policy require?",
+  "hcpcs": "G0560",
+  "service": "safety planning interventions, each 20 minutes personally performed by the billing practitioner, including assisting the patient in the identification of the following personalized elements of a safety plan: recognizing warning signs of an impending suicidal or substance use-related crisis; employing internal coping strategies; utilizing social contacts and social settings as a means of distraction from suicidal thoughts or risky substance use; utilizing family members, significant others, caregivers, and/or friends to help resolve the crisis; contacting mental health or substance use disorder professionals or agencies; and making the environment safe",
+  "icd10": "F16.11",
+  "diagnosis": "Hallucinogen abuse, in remission",
+  "relevant_docs": [
+   "L33252",
+   "L35022",
+   "L35070",
+   "L35101"
+  ]
+ },
+ {
+  "id": "A101",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied transesophageal echocardiography (tee) with contrast, or without contrast followed by with contrast, for congenital cardiac anomalies; including probe placement, image acquisition, interpretation and report (C8926) for a beneficiary with Embolism due to cardiac prosthetic devices, implants and grafts, sequela (T82.817S)?",
+  "hcpcs": "C8926",
+  "service": "transesophageal echocardiography (tee) with contrast, or without contrast followed by with contrast, for congenital cardiac anomalies; including probe placement, image acquisition, interpretation and report",
+  "icd10": "T82.817S",
+  "diagnosis": "Embolism due to cardiac prosthetic devices, implants and grafts, sequela",
+  "relevant_docs": [
+   "L33579",
+   "L33756",
+   "NCD 220.5"
+  ]
+ },
+ {
+  "id": "A102",
+  "set": "code_grounded",
+  "query": "Claim for percutaneous transluminal revascularization of or through coronary artery bypass graft (internal mammary, free arterial, venous), any combination of drug-eluting intracoronary stent, atherectomy and angioplasty, including distal protection when performed; each additional branch subtended by the bypass graft (list separately in addition to code for primary procedure) (C9605) was denied as not reasonable and necessary. Diagnosis: Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with unspecified angina pectoris (I25.739). Which coverage criteria support an appeal?",
+  "hcpcs": "C9605",
+  "service": "percutaneous transluminal revascularization of or through coronary artery bypass graft (internal mammary, free arterial, venous), any combination of drug-eluting intracoronary stent, atherectomy and angioplasty, including distal protection when performed; each additional branch subtended by the bypass graft (list separately in addition to code for primary procedure)",
+  "icd10": "I25.739",
+  "diagnosis": "Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with unspecified angina pectoris",
+  "relevant_docs": [
+   "L34761",
+   "NCD 20.7"
+  ]
+ },
+ {
+  "id": "A103",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: direct skilled nursing services of a licensed practical nurse (lpn) in the home health or hospice setting, each 15 minutes (G0300) billed with ICD-10 F03.C4 Unspecified dementia, severe, with anxiety. What does the coverage policy require?",
+  "hcpcs": "G0300",
+  "service": "direct skilled nursing services of a licensed practical nurse (lpn) in the home health or hospice setting, each 15 minutes",
+  "icd10": "F03.C4",
+  "diagnosis": "Unspecified dementia, severe, with anxiety",
+  "relevant_docs": [
+   "L34561"
+  ]
+ },
+ {
+  "id": "A104",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied injection, hydroxocobalamin, intramuscular, 10 mcg (J3425) for a beneficiary with Unspecified protein-calorie malnutrition (E46)?",
+  "hcpcs": "J3425",
+  "service": "injection, hydroxocobalamin, intramuscular, 10 mcg",
+  "icd10": "E46",
+  "diagnosis": "Unspecified protein-calorie malnutrition",
+  "relevant_docs": [
+   "L33967"
+  ]
+ },
+ {
+  "id": "A105",
+  "set": "code_grounded",
+  "query": "Claim for injection, perflutren lipid microspheres, per ml (Q9957) was denied as not reasonable and necessary. Diagnosis: Heartburn (R12). Which coverage criteria support an appeal?",
+  "hcpcs": "Q9957",
+  "service": "injection, perflutren lipid microspheres, per ml",
+  "icd10": "R12",
+  "diagnosis": "Heartburn",
+  "relevant_docs": [
+   "L38786"
+  ]
+ },
+ {
+  "id": "A106",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: caregiver training in behavior management/modification for caregiver(s) of patients with a mental or physical health diagnosis, administered by physician or other qualified health care professional (without the patient present), face-to-face; initial 30 minutes (G0539) billed with ICD-10 G11.5 Hypomyelination - hypogonadotropic hypogonadism - hypodontia. What does the coverage policy require?",
+  "hcpcs": "G0539",
+  "service": "caregiver training in behavior management/modification for caregiver(s) of patients with a mental or physical health diagnosis, administered by physician or other qualified health care professional (without the patient present), face-to-face; initial 30 minutes",
+  "icd10": "G11.5",
+  "diagnosis": "Hypomyelination - hypogonadotropic hypogonadism - hypodontia",
+  "relevant_docs": [
+   "L34562"
+  ]
+ },
+ {
+  "id": "A107",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied ankle foot orthosis, plastic or other material with ankle joint, with or without dorsiflexion assist, prefabricated, off-the shelf (L1972) for a beneficiary with Nondisplaced supracondylar fracture without intracondylar extension of lower end of left femur, subsequent encounter for closed fracture with delayed healing (S72.455G)?",
+  "hcpcs": "L1972",
+  "service": "ankle foot orthosis, plastic or other material with ankle joint, with or without dorsiflexion assist, prefabricated, off-the shelf",
+  "icd10": "S72.455G",
+  "diagnosis": "Nondisplaced supracondylar fracture without intracondylar extension of lower end of left femur, subsequent encounter for closed fracture with delayed healing",
+  "relevant_docs": [
+   "L34428",
+   "L34564",
+   "NCD 160.12",
+   "NCD 160.15",
+   "NCD 160.2",
+   "NCD 230.8",
+   "NCD 270.1"
+  ]
+ },
+ {
+  "id": "A108",
+  "set": "code_grounded",
+  "query": "Claim for iliac and/or femoral artery angiography, non-selective, bilateral or ipsilateral to catheter insertion, performed at the same time as cardiac catheterization and/or coronary angiography, includes positioning or placement of the catheter in the distal aorta or ipsilateral femoral or iliac artery, injection of dye, production of permanent images, and radiologic supervision and interpretation (list separately in addition to primary procedure) (G0278) was denied as not reasonable and necessary. Diagnosis: Metabolic disorder, unspecified (E88.9). Which coverage criteria support an appeal?",
+  "hcpcs": "G0278",
+  "service": "iliac and/or femoral artery angiography, non-selective, bilateral or ipsilateral to catheter insertion, performed at the same time as cardiac catheterization and/or coronary angiography, includes positioning or placement of the catheter in the distal aorta or ipsilateral femoral or iliac artery, injection of dye, production of permanent images, and radiologic supervision and interpretation (list separately in addition to primary procedure)",
+  "icd10": "E88.9",
+  "diagnosis": "Metabolic disorder, unspecified",
+  "relevant_docs": [
+   "L33557",
+   "L33959",
+   "NCD 20.25"
+  ]
+ },
+ {
+  "id": "A109",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: generator, neurostimulator (implantable), with rechargeable battery and charging system (C1820) billed with ICD-10 N39.42 Incontinence without sensory awareness. What does the coverage policy require?",
+  "hcpcs": "C1820",
+  "service": "generator, neurostimulator (implantable), with rechargeable battery and charging system",
+  "icd10": "N39.42",
+  "diagnosis": "Incontinence without sensory awareness",
+  "relevant_docs": [
+   "L39543",
+   "NCD 230.18"
+  ]
+ },
+ {
+  "id": "A110",
+  "set": "code_grounded",
+  "query": "Claim for prolotherapy (M0076) was denied as not reasonable and necessary. Which coverage criteria support an appeal?",
+  "hcpcs": "M0076",
+  "service": "prolotherapy",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "L38745",
+   "L38937",
+   "L39023",
+   "L39058",
+   "L39068",
+   "L39071",
+   "NCD 270.3"
+  ]
+ },
+ {
+  "id": "A111",
+  "set": "code_grounded",
+  "query": "Claim for leuprolide acetate (for depot suspension), 7.5 mg (J9217) was denied as not reasonable and necessary. Diagnosis: Superficial endometriosis of the right pelvic sidewall (N80.331). Which coverage criteria support an appeal?",
+  "hcpcs": "J9217",
+  "service": "leuprolide acetate (for depot suspension), 7.5 mg",
+  "icd10": "N80.331",
+  "diagnosis": "Superficial endometriosis of the right pelvic sidewall",
+  "relevant_docs": [
+   "L33394",
+   "L39387"
+  ]
+ },
+ {
+  "id": "A112",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: direct skilled nursing services of a registered nurse (rn) in the home health or hospice setting, each 15 minutes (G0299) billed with ICD-10 R63.4 Abnormal weight loss. What does the coverage policy require?",
+  "hcpcs": "G0299",
+  "service": "direct skilled nursing services of a registered nurse (rn) in the home health or hospice setting, each 15 minutes",
+  "icd10": "R63.4",
+  "diagnosis": "Abnormal weight loss",
+  "relevant_docs": [
+   "L34558"
+  ]
+ },
+ {
+  "id": "A113",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied percutaneous transluminal coronary atherectomy, with drug eluting intracoronary stent, with coronary angioplasty when performed; single major coronary artery or branch (C9602) for a beneficiary with Atherosclerosis of native coronary artery of transplanted heart with angina pectoris with documented spasm (I25.751)?",
+  "hcpcs": "C9602",
+  "service": "percutaneous transluminal coronary atherectomy, with drug eluting intracoronary stent, with coronary angioplasty when performed; single major coronary artery or branch",
+  "icd10": "I25.751",
+  "diagnosis": "Atherosclerosis of native coronary artery of transplanted heart with angina pectoris with documented spasm",
+  "relevant_docs": [
+   "L34761",
+   "NCD 20.7"
+  ]
+ },
+ {
+  "id": "A114",
+  "set": "code_grounded",
+  "query": "Claim for injection, immune globulin, (gammagard liquid/gammagard liquid erc), 500 mg (J1569) was denied as not reasonable and necessary. Diagnosis: Chronic lymphocytic leukemia of B-cell type in relapse (C91.12). Which coverage criteria support an appeal?",
+  "hcpcs": "J1569",
+  "service": "injection, immune globulin, (gammagard liquid/gammagard liquid erc), 500 mg",
+  "icd10": "C91.12",
+  "diagnosis": "Chronic lymphocytic leukemia of B-cell type in relapse",
+  "relevant_docs": [
+   "L34007",
+   "L34314",
+   "L34580",
+   "L34771",
+   "L35093",
+   "L35891",
+   "L39314",
+   "NCD 250.3"
+  ]
+ },
+ {
+  "id": "A115",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: insertion of implants into the soft palate; minimum of three implants (C9727) billed with ICD-10 Q38.2 Macroglossia. What does the coverage policy require?",
+  "hcpcs": "C9727",
+  "service": "insertion of implants into the soft palate; minimum of three implants",
+  "icd10": "Q38.2",
+  "diagnosis": "Macroglossia",
+  "relevant_docs": [
+   "L34526"
+  ]
+ },
+ {
+  "id": "A116",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied safety planning interventions, each 20 minutes personally performed by the billing practitioner, including assisting the patient in the identification of the following personalized elements of a safety plan: recognizing warning signs of an impending suicidal or substance use-related crisis; employing internal coping strategies; utilizing social contacts and social settings as a means of distraction from suicidal thoughts or risky substance use; utilizing family members, significant others, caregivers, and/or friends to help resolve the crisis; contacting mental health or substance use disorder professionals or agencies; and making the environment safe (G0560) for a beneficiary with Traumatic subdural hemorrhage with loss of consciousness of 30 minutes or less, sequela (S06.5X1S)?",
+  "hcpcs": "G0560",
+  "service": "safety planning interventions, each 20 minutes personally performed by the billing practitioner, including assisting the patient in the identification of the following personalized elements of a safety plan: recognizing warning signs of an impending suicidal or substance use-related crisis; employing internal coping strategies; utilizing social contacts and social settings as a means of distraction from suicidal thoughts or risky substance use; utilizing family members, significant others, caregivers, and/or friends to help resolve the crisis; contacting mental health or substance use disorder professionals or agencies; and making the environment safe",
+  "icd10": "S06.5X1S",
+  "diagnosis": "Traumatic subdural hemorrhage with loss of consciousness of 30 minutes or less, sequela",
+  "relevant_docs": [
+   "L35022",
+   "L35070",
+   "L35101"
+  ]
+ },
+ {
+  "id": "A117",
+  "set": "code_grounded",
+  "query": "Claim for home sleep test (hst) with type iii portable monitor, unattended; minimum of 4 channels: 2 respiratory movement/airflow, 1 ecg/heart rate and 1 oxygen saturation (G0399) was denied as not reasonable and necessary. Diagnosis: Hypersomnia, unspecified (G47.10). Which coverage criteria support an appeal?",
+  "hcpcs": "G0399",
+  "service": "home sleep test (hst) with type iii portable monitor, unattended; minimum of 4 channels: 2 respiratory movement/airflow, 1 ecg/heart rate and 1 oxygen saturation",
+  "icd10": "G47.10",
+  "diagnosis": "Hypersomnia, unspecified",
+  "relevant_docs": [
+   "L33405",
+   "L35050",
+   "L36593",
+   "L36839",
+   "L36861",
+   "L36902",
+   "NCD 240.4",
+   "NCD 240.4.1"
+  ]
+ },
+ {
+  "id": "A118",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: most recent glycemic status assessment (hba1c or gmi) level > 9.0% (M1211) billed with ICD-10 E11.3541 Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye. What does the coverage policy require?",
+  "hcpcs": "M1211",
+  "service": "most recent glycemic status assessment (hba1c or gmi) level > 9.0%",
+  "icd10": "E11.3541",
+  "diagnosis": "Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye",
+  "relevant_docs": [
+   "L33431"
+  ]
+ },
+ {
+  "id": "A119",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied direct skilled nursing services of a licensed practical nurse (lpn) in the home health or hospice setting, each 15 minutes (G0300) for a beneficiary with Acute kidney failure, unspecified (N17.9)?",
+  "hcpcs": "G0300",
+  "service": "direct skilled nursing services of a licensed practical nurse (lpn) in the home health or hospice setting, each 15 minutes",
+  "icd10": "N17.9",
+  "diagnosis": "Acute kidney failure, unspecified",
+  "relevant_docs": [
+   "L34559"
+  ]
+ },
+ {
+  "id": "A120",
+  "set": "code_grounded",
+  "query": "Claim for drug test(s), definitive, utilizing (1) drug identification methods able to identify individual drugs and distinguish between structural isomers (but not necessarily stereoisomers), including, but not limited to gc/ms (any type, single or tandem) and lc/ms (any type, single or tandem and excluding immunoassays (e.g., ia, eia, elisa, emit, fpia) and enzymatic methods (e.g., alcohol dehydrogenase)), (2) stable isotope or other universally recognized internal standards in all samples (e.g., to control for matrix effects, interferences and variations in signal strength), and (3) method or drug-specific calibration and matrix-matched quality control material (e.g., to control for instrument variations and mass spectral drift); qualitative or quantitative, all sources, includes specimen validity testing, per day; 1-7 drug class(es), including metabolite(s) if performed (G0480) was denied as not reasonable and necessary. Diagnosis: Poisoning by unspecified psychodysleptics [hallucinogens], assault, initial encounter (T40.903A). Which coverage criteria support an appeal?",
+  "hcpcs": "G0480",
+  "service": "drug test(s), definitive, utilizing (1) drug identification methods able to identify individual drugs and distinguish between structural isomers (but not necessarily stereoisomers), including, but not limited to gc/ms (any type, single or tandem) and lc/ms (any type, single or tandem and excluding immunoassays (e.g., ia, eia, elisa, emit, fpia) and enzymatic methods (e.g., alcohol dehydrogenase)), (2) stable isotope or other universally recognized internal standards in all samples (e.g., to control for matrix effects, interferences and variations in signal strength), and (3) method or drug-specific calibration and matrix-matched quality control material (e.g., to control for instrument variations and mass spectral drift); qualitative or quantitative, all sources, includes specimen validity testing, per day; 1-7 drug class(es), including metabolite(s) if performed",
+  "icd10": "T40.903A",
+  "diagnosis": "Poisoning by unspecified psychodysleptics [hallucinogens], assault, initial encounter",
+  "relevant_docs": [
+   "L34645",
+   "L35006",
+   "L35724",
+   "L36029",
+   "L36393",
+   "L36668",
+   "L39611",
+   "NCD 130.5",
+   "NCD 130.6"
+  ]
+ },
+ {
+  "id": "A121",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: hyaluronan or derivative, synojoynt, for intra-articular injection, 1 mg (J7331) billed with ICD-10 M17.32 Unilateral post-traumatic osteoarthritis, left knee. What does the coverage policy require?",
+  "hcpcs": "J7331",
+  "service": "hyaluronan or derivative, synojoynt, for intra-articular injection, 1 mg",
+  "icd10": "M17.32",
+  "diagnosis": "Unilateral post-traumatic osteoarthritis, left knee",
+  "relevant_docs": [
+   "L33394",
+   "L39260",
+   "L39529"
+  ]
+ },
+ {
+  "id": "A122",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied iliac and/or femoral artery angiography, non-selective, bilateral or ipsilateral to catheter insertion, performed at the same time as cardiac catheterization and/or coronary angiography, includes positioning or placement of the catheter in the distal aorta or ipsilateral femoral or iliac artery, injection of dye, production of permanent images, and radiologic supervision and interpretation (list separately in addition to primary procedure) (G0278) for a beneficiary with Atherosclerosis of autologous vein bypass graft(s) of the extremities with rest pain, right leg (I70.421)?",
+  "hcpcs": "G0278",
+  "service": "iliac and/or femoral artery angiography, non-selective, bilateral or ipsilateral to catheter insertion, performed at the same time as cardiac catheterization and/or coronary angiography, includes positioning or placement of the catheter in the distal aorta or ipsilateral femoral or iliac artery, injection of dye, production of permanent images, and radiologic supervision and interpretation (list separately in addition to primary procedure)",
+  "icd10": "I70.421",
+  "diagnosis": "Atherosclerosis of autologous vein bypass graft(s) of the extremities with rest pain, right leg",
+  "relevant_docs": [
+   "L33557",
+   "L35092",
+   "L36767",
+   "NCD 20.25"
+  ]
+ },
+ {
+  "id": "A123",
+  "set": "code_grounded",
+  "query": "Claim for development testing, with interpretation and report, per standardized instrument form (G0451) was denied as not reasonable and necessary. Diagnosis: Agnosia (R48.1). Which coverage criteria support an appeal?",
+  "hcpcs": "G0451",
+  "service": "development testing, with interpretation and report, per standardized instrument form",
+  "icd10": "R48.1",
+  "diagnosis": "Agnosia",
+  "relevant_docs": [
+   "L33580",
+   "L34520",
+   "L35022",
+   "L35070",
+   "L35101",
+   "NCD 170.2",
+   "NCD 170.3",
+   "NCD 50.1",
+   "NCD 50.2"
+  ]
+ },
+ {
+  "id": "A124",
+  "set": "code_grounded",
+  "query": "Medicare denial, CARC 50: probe, image-guided, robotic, waterjet ablation (C2596) billed with ICD-10 N40.1 Benign prostatic hyperplasia with lower urinary tract symptoms. What does the coverage policy require?",
+  "hcpcs": "C2596",
+  "service": "probe, image-guided, robotic, waterjet ablation",
+  "icd10": "N40.1",
+  "diagnosis": "Benign prostatic hyperplasia with lower urinary tract symptoms",
+  "relevant_docs": [
+   "L35490",
+   "L38367",
+   "L38378",
+   "L38549",
+   "L38682",
+   "L38705",
+   "L38712",
+   "L38726"
+  ]
+ },
+ {
+  "id": "A125",
+  "set": "code_grounded",
+  "query": "How do I appeal a denied take-home supply of nasal naloxone; 2-pack of 8mg per 0.1 ml nasal spray (provision of the services by a medicare-enrolled opioid treatment program); list separately in addition to code for primary procedure (G1028) for a beneficiary with Opioid use, unspecified, uncomplicated (F11.90)?",
+  "hcpcs": "G1028",
+  "service": "take-home supply of nasal naloxone; 2-pack of 8mg per 0.1 ml nasal spray (provision of the services by a medicare-enrolled opioid treatment program); list separately in addition to code for primary procedure",
+  "icd10": "F11.90",
+  "diagnosis": "Opioid use, unspecified, uncomplicated",
+  "relevant_docs": [
+   "L39849"
+  ]
+ },
+ {
+  "id": "A126",
+  "set": "code_grounded",
+  "query": "Claim for magnetic resonance angiography without contrast, spinal canal and contents (C8932) was denied as not reasonable and necessary. Diagnosis: Atherosclerosis of native arteries of extremities with gangrene, left leg (I70.262). Which coverage criteria support an appeal?",
+  "hcpcs": "C8932",
+  "service": "magnetic resonance angiography without contrast, spinal canal and contents",
+  "icd10": "I70.262",
+  "diagnosis": "Atherosclerosis of native arteries of extremities with gangrene, left leg",
+  "relevant_docs": [
+   "L33633",
+   "L34424",
+   "NCD 220.2",
+   "NCD 220.3"
+  ]
+ },
+ {
+  "id": "A127",
+  "set": "code_grounded",
+  "query": "What does Medicare require before it covers remote evaluation of recorded video and/or images submitted by an established patient (e.g., store and forward), including interpretation with follow-up with the patient within 24 business hours, not originating from a related e/m service provided within the previous 7 days nor leading to an e/m service or procedure within the next 24 hours or soonest available appointment (G2010)?",
+  "hcpcs": "G2010",
+  "service": "remote evaluation of recorded video and/or images submitted by an established patient (e.g., store and forward), including interpretation with follow-up with the patient within 24 business hours, not originating from a related e/m service provided within the previous 7 days nor leading to an e/m service or procedure within the next 24 hours or soonest available appointment",
+  "icd10": null,
+  "diagnosis": null,
+  "relevant_docs": [
+   "L33942",
+   "L34049",
+   "NCD 150.5",
+   "NCD 160.7",
+   "NCD 230.18",
+   "NCD 250.1",
+   "NCD 270.1",
+   "NCD 270.2",
+   "NCD 270.3",
+   "NCD 270.4",
+   "NCD 270.5",
+   "NCD 270.6",
+   "NCD 280.3",
+   "NCD 30.1"
+  ]
+ },
+ {
+  "id": "B000",
+  "set": "passage_questions",
+  "query": "What is the level of evidence supporting the use of botulinum toxin injections for upper limb spasticity in adults?",
+  "source_span": 11430,
+  "relevant_spans": [
+   5178,
+   5286,
+   11157,
+   11265,
+   11430,
+   11717
+  ],
+  "query_term_overlap": 0.417
+ },
+ {
+  "id": "B001",
+  "set": "passage_questions",
+  "query": "Is botulinum toxin coverage denied for treatment of chronic anal fissures in patients who have failed conservative measures?",
+  "source_span": 5274,
+  "relevant_spans": [
+   5166,
+   5274,
+   11145,
+   11254,
+   11418,
+   11706
+  ],
+  "query_term_overlap": 0.923
+ },
+ {
+  "id": "B002",
+  "set": "passage_questions",
+  "query": "What is the typical timeframe for pain reduction after trigger point injections in patients with musculoskeletal pain syndromes?",
+  "source_span": 1846,
+  "relevant_spans": [
+   1846,
+   4464
+  ],
+  "query_term_overlap": 0.417
+ },
+ {
+  "id": "B003",
+  "set": "passage_questions",
+  "query": "What is the current Medicare coverage policy for minimally invasive GERD procedures?",
+  "source_span": 4776,
+  "relevant_spans": [
+   4776
+  ],
+  "query_term_overlap": 0.222
+ },
+ {
+  "id": "B004",
+  "set": "passage_questions",
+  "query": "What are the specific clinical criteria required for Medicare coverage of molecular diagnostic tests for Hereditary Transthyretin Amyloidosis?",
+  "source_span": 11840,
+  "relevant_spans": [
+   11792,
+   11802,
+   11817,
+   11840
+  ],
+  "query_term_overlap": 0.615
+ },
+ {
+  "id": "B005",
+  "set": "passage_questions",
+  "query": "What is the exception to using casting and strapping codes as an initial service for a physician who applies the initial cast, strap, or splint and assumes all subsequent care?",
+  "source_span": 2475,
+  "relevant_spans": [
+   2475
+  ],
+  "query_term_overlap": 0.812
+ },
+ {
+  "id": "B006",
+  "set": "passage_questions",
+  "query": "What are the common indications for ordering neuropsychological assessments in patients?",
+  "source_span": 3343,
+  "relevant_spans": [
+   3343
+  ],
+  "query_term_overlap": 0.571
+ },
+ {
+  "id": "B007",
+  "set": "passage_questions",
+  "query": "What is the progression pattern of Amyotrophic Lateral Sclerosis (ALS) that affects hospice eligibility?",
+  "source_span": 3441,
+  "relevant_spans": [
+   3441
+  ],
+  "query_term_overlap": 0.8
+ },
+ {
+  "id": "B008",
+  "set": "passage_questions",
+  "query": "What are the specific scenarios in which Medicare will cover corticosteroids for treating Immune Thrombocytopenia (ITP) in adults?",
+  "source_span": 7775,
+  "relevant_spans": [
+   7775
+  ],
+  "query_term_overlap": 0.545
+ },
+ {
+  "id": "B009",
+  "set": "passage_questions",
+  "query": "What criteria must a biomarker meet to be considered clinically useful for Medicare coverage?",
+  "source_span": 5895,
+  "relevant_spans": [
+   5895,
+   5948,
+   6115,
+   6338
+  ],
+  "query_term_overlap": 0.667
+ },
+ {
+  "id": "B010",
+  "set": "passage_questions",
+  "query": "What are the indications for using diagnostic testing for peripheral arterial disease (PAD) to guide therapy?",
+  "source_span": 12290,
+  "relevant_spans": [
+   12290
+  ],
+  "query_term_overlap": 0.545
+ },
+ {
+  "id": "B011",
+  "set": "passage_questions",
+  "query": "What is the criteria for establishing a plan of treatment for home health services for a blind diabetic patient?",
+  "source_span": 13824,
+  "relevant_spans": [
+   13824
+  ],
+  "query_term_overlap": 0.636
+ },
+ {
+  "id": "B012",
+  "set": "passage_questions",
+  "query": "What is the specific type of cancer for which Medicare will cover NRAS genetic testing?",
+  "source_span": 6621,
+  "relevant_spans": [
+   4725,
+   5409,
+   6070,
+   6621
+  ],
+  "query_term_overlap": 0.556
+ },
+ {
+  "id": "B013",
+  "set": "passage_questions",
+  "query": "What is the rationale for requiring molecular testing for patients with increased risk of upper gastrointestinal metaplasia, dysplasia, or malignancy?",
+  "source_span": 9817,
+  "relevant_spans": [
+   9754,
+   9784,
+   9817,
+   9862
+  ],
+  "query_term_overlap": 0.769
+ },
+ {
+  "id": "B014",
+  "set": "passage_questions",
+  "query": "What is the billing policy for remote interrogation of ICDs?",
+  "source_span": 2572,
+  "relevant_spans": [
+   2572
+  ],
+  "query_term_overlap": 0.5
+ },
+ {
+  "id": "B015",
+  "set": "passage_questions",
+  "query": "What is the deadline for approval of clinical studies for extracorporeal photopheresis to maintain coverage for a specific indication?",
+  "source_span": 13533,
+  "relevant_spans": [
+   13533
+  ],
+  "query_term_overlap": 0.545
+ },
+ {
+  "id": "B016",
+  "set": "passage_questions",
+  "query": "What documentation is required to support the medical necessity for fundus photography in a patient's medical record for Medicare coverage?",
+  "source_span": 500,
+  "relevant_spans": [
+   500
+  ],
+  "query_term_overlap": 0.75
+ },
+ {
+  "id": "B017",
+  "set": "passage_questions",
+  "query": "What is the Medicare coverage policy for reimbursement of physiologic studies during the same encounter as duplex scanning?",
+  "source_span": 5638,
+  "relevant_spans": [
+   5638
+  ],
+  "query_term_overlap": 0.75
+ },
+ {
+  "id": "B018",
+  "set": "passage_questions",
+  "query": "What is the sensitivity of the 40-GEP test compared to the 1/2A test?",
+  "source_span": 9938,
+  "relevant_spans": [
+   9938,
+   10050
+  ],
+  "query_term_overlap": 0.75
+ },
+ {
+  "id": "B019",
+  "set": "passage_questions",
+  "query": "Can a patient with end stage renal disease still be eligible for hospice care if they are on dialysis?",
+  "source_span": 237,
+  "relevant_spans": [
+   237,
+   239
+  ],
+  "query_term_overlap": 0.9
+ },
+ {
+  "id": "B020",
+  "set": "passage_questions",
+  "query": "What are specific clinical scenarios where digoxin level monitoring is medically necessary for patients receiving digoxin therapy?",
+  "source_span": 13495,
+  "relevant_spans": [
+   13495
+  ],
+  "query_term_overlap": 0.538
+ },
+ {
+  "id": "B021",
+  "set": "passage_questions",
+  "query": "How long can an inpatient hospital stay for alcohol rehabilitation be extended beyond the standard 16-19 days?",
+  "source_span": 13294,
+  "relevant_spans": [
+   13294
+  ],
+  "query_term_overlap": 0.769
+ },
+ {
+  "id": "B022",
+  "set": "passage_questions",
+  "query": "What is the outcome of Aquablation treatment for Benign Prostatic Hyperplasia (BPH) in terms of urinary flow rates and symptoms?",
+  "source_span": 7954,
+  "relevant_spans": [
+   7954,
+   7992,
+   8385,
+   8438,
+   8499
+  ],
+  "query_term_overlap": 0.462
+ },
+ {
+  "id": "B023",
+  "set": "passage_questions",
+  "query": "What documentation requirements must be met for hemodialysis services to be supported in a patient's medical record?",
+  "source_span": 7213,
+  "relevant_spans": [
+   7119,
+   7165,
+   7213
+  ],
+  "query_term_overlap": 0.7
+ },
+ {
+  "id": "B024",
+  "set": "passage_questions",
+  "query": "What testing supports medical necessity for cataract surgery?",
+  "source_span": 3053,
+  "relevant_spans": [
+   3053
+  ],
+  "query_term_overlap": 0.857
+ },
+ {
+  "id": "B025",
+  "set": "passage_questions",
+  "query": "What is the current evidence for the use of Myobloc in treating blepharospasm?",
+  "source_span": 8769,
+  "relevant_spans": [
+   95,
+   8769
+  ],
+  "query_term_overlap": 0.571
+ },
+ {
+  "id": "B026",
+  "set": "passage_questions",
+  "query": "What conditions are considered absolute contraindications for total knee replacement surgery under Medicare?",
+  "source_span": 6426,
+  "relevant_spans": [
+   6426
+  ],
+  "query_term_overlap": 0.727
+ },
+ {
+  "id": "B027",
+  "set": "passage_questions",
+  "query": "What is the condition that must be present for outpatient physical and occupational therapy services to be covered?",
+  "source_span": 922,
+  "relevant_spans": [
+   922
+  ],
+  "query_term_overlap": 0.667
+ },
+ {
+  "id": "B028",
+  "set": "passage_questions",
+  "query": "What conditions are excluded from Medicare coverage for erythropoiesis-stimulating agents (ESAs) if the underlying condition is expected to resolve on its own?",
+  "source_span": 9698,
+  "relevant_spans": [
+   9698,
+   13123
+  ],
+  "query_term_overlap": 0.231
+ },
+ {
+  "id": "B029",
+  "set": "passage_questions",
+  "query": "What is the requirement for a provider to be credentialed for transurethral waterjet ablation of the prostate?",
+  "source_span": 8178,
+  "relevant_spans": [
+   8178,
+   8421,
+   8482
+  ],
+  "query_term_overlap": 0.75
+ },
+ {
+  "id": "B030",
+  "set": "passage_questions",
+  "query": "What is the definition of radiculopathy in the context of Medicare coverage policy for facet joint interventions?",
+  "source_span": 8887,
+  "relevant_spans": [
+   8569,
+   8887
+  ],
+  "query_term_overlap": 0.4
+ },
+ {
+  "id": "B031",
+  "set": "passage_questions",
+  "query": "What is the Medicare coverage policy regarding the use of gastrointestinal pathogen panels in outpatient settings?",
+  "source_span": 7717,
+  "relevant_spans": [
+   7698,
+   7717
+  ],
+  "query_term_overlap": 0.455
+ },
+ {
+  "id": "B032",
+  "set": "passage_questions",
+  "query": "What services are not covered under Medicare for patients with specific job-related needs?",
+  "source_span": 3199,
+  "relevant_spans": [
+   3199
+  ],
+  "query_term_overlap": 0.727
+ },
+ {
+  "id": "B033",
+  "set": "passage_questions",
+  "query": "What documentation is required to support the medical necessity of electrocardiographic monitoring for a patient with continuing symptoms after a recent workup?",
+  "source_span": 3873,
+  "relevant_spans": [
+   3873
+  ],
+  "query_term_overlap": 0.571
+ },
+ {
+  "id": "B034",
+  "set": "passage_questions",
+  "query": "Can dd-cfDNA testing replace surveillance biopsies for detecting allograft injury and rejection in transplant patients?",
+  "source_span": 11996,
+  "relevant_spans": [
+   11996,
+   12020,
+   12044,
+   12068,
+   12369
+  ],
+  "query_term_overlap": 0.833
+ },
+ {
+  "id": "B035",
+  "set": "passage_questions",
+  "query": "What is the threshold body surface area for breast reduction surgery to be considered medically necessary?",
+  "source_span": 4841,
+  "relevant_spans": [
+   4841,
+   8952
+  ],
+  "query_term_overlap": 0.818
+ },
+ {
+  "id": "B036",
+  "set": "passage_questions",
+  "query": "What types of nerve injections or procedures are covered for chronic pain treatment?",
+  "source_span": 12886,
+  "relevant_spans": [
+   12406,
+   12496,
+   12586,
+   12675,
+   12886
+  ],
+  "query_term_overlap": 0.667
+ },
+ {
+  "id": "B037",
+  "set": "passage_questions",
+  "query": "What is the specific patient population eligible for coverage under this policy for rheumatoid arthritis treatment?",
+  "source_span": 10311,
+  "relevant_spans": [
+   10217,
+   10232,
+   10311,
+   10367
+  ],
+  "query_term_overlap": 0.545
+ },
+ {
+  "id": "B038",
+  "set": "passage_questions",
+  "query": "What is the updated criteria for performing FFRct after a CCTA scan?",
+  "source_span": 8248,
+  "relevant_spans": [
+   7804,
+   8248,
+   8607,
+   8865,
+   9471
+  ],
+  "query_term_overlap": 0.625
+ },
+ {
+  "id": "B039",
+  "set": "passage_questions",
+  "query": "What is the criteria for stress testing in patients with a history of coronary artery disease who have not had a recent evaluation?",
+  "source_span": 4804,
+  "relevant_spans": [
+   4804,
+   8071
+  ],
+  "query_term_overlap": 0.643
+ },
+ {
+  "id": "B040",
+  "set": "passage_questions",
+  "query": "What are the specific venous territories assessed for deep vein patency in a three-point compression ultrasound scan?",
+  "source_span": 5423,
+  "relevant_spans": [
+   1087,
+   5423
+  ],
+  "query_term_overlap": 0.769
+ },
+ {
+  "id": "B041",
+  "set": "passage_questions",
+  "query": "What is the exception for patients with chronic ulcerative colitis who have had left-sided colitis for over 15 years?",
+  "source_span": 1016,
+  "relevant_spans": [
+   1016,
+   8804
+  ],
+  "query_term_overlap": 0.846
+ },
+ {
+  "id": "B042",
+  "set": "passage_questions",
+  "query": "What is the current Medicare coverage policy for superficial radiation therapy for nonmelanoma skin cancers?",
+  "source_span": 12091,
+  "relevant_spans": [
+   12091,
+   12114,
+   12137,
+   12168,
+   12191
+  ],
+  "query_term_overlap": 0.091
+ },
+ {
+  "id": "B043",
+  "set": "passage_questions",
+  "query": "What is the basis for determining the frequency of presumptive urine drug testing (UDT) for patients with substance use disorder (SUD)?",
+  "source_span": 6215,
+  "relevant_spans": [
+   6215
+  ],
+  "query_term_overlap": 0.643
+ },
+ {
+  "id": "B044",
+  "set": "passage_questions",
+  "query": "What conditions are excluded from Medicare coverage for erythropoiesis-stimulating agents (ESAs) in cancer patients?",
+  "source_span": 14099,
+  "relevant_spans": [
+   14099
+  ],
+  "query_term_overlap": 0.545
+ },
+ {
+  "id": "B045",
+  "set": "passage_questions",
+  "query": "What is the Medicare coverage for non-invasive vascular studies for patients with suspected arterial occlusive disease?",
+  "source_span": 843,
+  "relevant_spans": [
+   843,
+   2279
+  ],
+  "query_term_overlap": 0.583
+ },
+ {
+  "id": "B046",
+  "set": "passage_questions",
+  "query": "What are the indications for cardiac catheterization and coronary angiography in Medicare coverage policy?",
+  "source_span": 514,
+  "relevant_spans": [
+   514
+  ],
+  "query_term_overlap": 0.556
+ },
+ {
+  "id": "B047",
+  "set": "passage_questions",
+  "query": "What is the FAST scale used to measure in patients with Alzheimer's disease?",
+  "source_span": 3701,
+  "relevant_spans": [
+   3701
+  ],
+  "query_term_overlap": 0.375
+ },
+ {
+  "id": "B048",
+  "set": "passage_questions",
+  "query": "What is the treatment response of Multifocal Motor Neuropathy (MMN) to Immune Globulin Intravenous (IVIg) therapy?",
+  "source_span": 2831,
+  "relevant_spans": [
+   2831
+  ],
+  "query_term_overlap": 0.417
+ },
+ {
+  "id": "B049",
+  "set": "passage_questions",
+  "query": "What is the difference between a single-gene test and a multi-gene panel in the context of pharmacogenomics testing?",
+  "source_span": 7917,
+  "relevant_spans": [
+   7828,
+   7917,
+   8051,
+   8128
+  ],
+  "query_term_overlap": 0.5
+ },
+ {
+  "id": "B050",
+  "set": "passage_questions",
+  "query": "What is the preferred method for measuring prostate volume in patients undergoing prostate surgery?",
+  "source_span": 8395,
+  "relevant_spans": [
+   8002,
+   8395,
+   8448,
+   8509
+  ],
+  "query_term_overlap": 0.444
+ },
+ {
+  "id": "B051",
+  "set": "passage_questions",
+  "query": "When is expanded panel testing considered clinically useful?",
+  "source_span": 9119,
+  "relevant_spans": [
+   9119,
+   9191,
+   9313,
+   9355
+  ],
+  "query_term_overlap": 0.571
+ },
+ {
+  "id": "B052",
+  "set": "passage_questions",
+  "query": "What is the minimum criteria for a gene panel to be considered reasonable and necessary for Medicare coverage?",
+  "source_span": 7831,
+  "relevant_spans": [
+   7831,
+   7920,
+   8054,
+   8131
+  ],
+  "query_term_overlap": 0.7
+ },
+ {
+  "id": "B053",
+  "set": "passage_questions",
+  "query": "What is the Medicare coverage policy for colonoscopy procedures related to inflammatory bowel disease and surveillance for colorectal cancer?",
+  "source_span": 2762,
+  "relevant_spans": [
+   2762
+  ],
+  "query_term_overlap": 0.538
+ },
+ {
+  "id": "B054",
+  "set": "passage_questions",
+  "query": "What is the criteria for Medicare coverage of wart removal in immunosuppressed patients?",
+  "source_span": 427,
+  "relevant_spans": [
+   427
+  ],
+  "query_term_overlap": 0.625
+ },
+ {
+  "id": "B055",
+  "set": "passage_questions",
+  "query": "What is the requirement for Medicare coverage of sacroiliac joint injections?",
+  "source_span": 10339,
+  "relevant_spans": [
+   10107,
+   10188,
+   10268,
+   10296,
+   10339
+  ],
+  "query_term_overlap": 0.143
+ },
+ {
+  "id": "B056",
+  "set": "passage_questions",
+  "query": "What conditions of the head and neck region are covered by Medicare for MRI evaluations?",
+  "source_span": 3085,
+  "relevant_spans": [
+   3085
+  ],
+  "query_term_overlap": 0.556
+ },
+ {
+  "id": "B057",
+  "set": "passage_questions",
+  "query": "What is the role of Computed Tomography Cerebral Perfusion Analysis (CTP) in identifying patients who may benefit from Endovascular Treatment (EVT) for stroke?",
+  "source_span": 8590,
+  "relevant_spans": [
+   8590
+  ],
+  "query_term_overlap": 0.5
+ },
+ {
+  "id": "B058",
+  "set": "passage_questions",
+  "query": "What is the prostate volume range considered suitable for Robotic Waterjet Treatment as a treatment option for LUTS/BPH according to AUA guidelines?",
+  "source_span": 8497,
+  "relevant_spans": [
+   7952,
+   7990,
+   8383,
+   8436,
+   8497
+  ],
+  "query_term_overlap": 0.733
+ },
+ {
+  "id": "B059",
+  "set": "passage_questions",
+  "query": "What is a specific clinical setting where stress echocardiography is indicated for patients with suspected ischemic heart disease?",
+  "source_span": 2919,
+  "relevant_spans": [
+   622,
+   2919
+  ],
+  "query_term_overlap": 0.692
+ },
+ {
+  "id": "B060",
+  "set": "passage_questions",
+  "query": "What is the effect of Gonadotropin-Releasing Hormone (GONB) on medication consumption in patients with chronic pain?",
+  "source_span": 12554,
+  "relevant_spans": [
+   12464,
+   12554,
+   12643,
+   12733,
+   12944
+  ],
+  "query_term_overlap": 0.455
+ },
+ {
+  "id": "B061",
+  "set": "passage_questions",
+  "query": "What criteria must a genetic test meet to be considered medically reasonable and necessary for Medicare coverage?",
+  "source_span": 9516,
+  "relevant_spans": [
+   9501,
+   9516
+  ],
+  "query_term_overlap": 0.636
+ },
+ {
+  "id": "B062",
+  "set": "passage_questions",
+  "query": "Can a repeat GGT test be necessary if the initial result is normal and there are no new indications for liver dysfunction evaluation?",
+  "source_span": 13636,
+  "relevant_spans": [
+   13636
+  ],
+  "query_term_overlap": 0.923
+ },
+ {
+  "id": "B063",
+  "set": "passage_questions",
+  "query": "What is the typical frequency for home health physical therapy assessments for orthotic or prosthetic devices?",
+  "source_span": 2010,
+  "relevant_spans": [
+   2010
+  ],
+  "query_term_overlap": 0.364
+ },
+ {
+  "id": "B064",
+  "set": "passage_questions",
+  "query": "What are the specific conditions that require cataract surgery to be medically reasonable and necessary?",
+  "source_span": 9016,
+  "relevant_spans": [
+   4867,
+   9016
+  ],
+  "query_term_overlap": 0.667
+ },
+ {
+  "id": "B065",
+  "set": "passage_questions",
+  "query": "What conditions does Medicare deny coverage for when using intravenous immunoglobulin (IVIG)?",
+  "source_span": 2210,
+  "relevant_spans": [
+   2210,
+   4904
+  ],
+  "query_term_overlap": 0.182
+ },
+ {
+  "id": "B066",
+  "set": "passage_questions",
+  "query": "What information must be submitted by providers to justify the use of next-generation sequencing for cancer diagnosis and care in Medicare beneficiaries?",
+  "source_span": 7567,
+  "relevant_spans": [
+   7567,
+   7570,
+   7590,
+   7593,
+   7605,
+   7608,
+   7620,
+   7628
+  ],
+  "query_term_overlap": 0.714
+ },
+ {
+  "id": "B067",
+  "set": "passage_questions",
+  "query": "Can a shared recorder be used for a 30-day monitoring period?",
+  "source_span": 12393,
+  "relevant_spans": [
+   12345,
+   12381,
+   12393
+  ],
+  "query_term_overlap": 1.0
+ },
+ {
+  "id": "B068",
+  "set": "passage_questions",
+  "query": "What is a surgical procedure for treating benign prostatic hyperplasia that uses high-pressure saline to remove prostatic tissue?",
+  "source_span": 8419,
+  "relevant_spans": [
+   7970,
+   8176,
+   8364,
+   8419,
+   8480
+  ],
+  "query_term_overlap": 0.692
+ },
+ {
+  "id": "B069",
+  "set": "passage_questions",
+  "query": "What is the primary function of a hemorheograph in a preoperative and postoperative setting?",
+  "source_span": 13748,
+  "relevant_spans": [
+   13748
+  ],
+  "query_term_overlap": 0.429
+ },
+ {
+  "id": "B070",
+  "set": "passage_questions",
+  "query": "What is the requirement for oxygen therapy and oxygen equipment to be covered in conjunction with a PAP device for treating obstructive sleep apnea?",
+  "source_span": 1149,
+  "relevant_spans": [
+   1149
+  ],
+  "query_term_overlap": 0.769
+ },
+ {
+  "id": "B071",
+  "set": "passage_questions",
+  "query": "What documentation is required for debridement services to be covered under Medicare?",
+  "source_span": 6890,
+  "relevant_spans": [
+   5005,
+   6890,
+   8935
+  ],
+  "query_term_overlap": 0.375
+ },
+ {
+  "id": "B072",
+  "set": "passage_questions",
+  "query": "What is the definition of a Stage 3 pressure injury?",
+  "source_span": 1601,
+  "relevant_spans": [
+   1006,
+   1078,
+   1601,
+   1693,
+   1722
+  ],
+  "query_term_overlap": 0.667
+ },
+ {
+  "id": "B073",
+  "set": "passage_questions",
+  "query": "Can biomarkers help reduce unnecessary biopsies in men with elevated PSA levels?",
+  "source_span": 9100,
+  "relevant_spans": [
+   9100,
+   9172,
+   9206,
+   9336
+  ],
+  "query_term_overlap": 0.889
+ },
+ {
+  "id": "B074",
+  "set": "passage_questions",
+  "query": "What is a minimally invasive surgical option for treating benign prostatic hyperplasia (BPH) that was recently approved for Medicare coverage?",
+  "source_span": 8328,
+  "relevant_spans": [
+   8328
+  ],
+  "query_term_overlap": 0.643
+ },
+ {
+  "id": "B075",
+  "set": "passage_questions",
+  "query": "Can EMG be used to optimize botulinum toxin injection location and is there a limit on the number of EMG tests per nerve?",
+  "source_span": 3782,
+  "relevant_spans": [
+   3782
+  ],
+  "query_term_overlap": 0.909
+ },
+ {
+  "id": "B076",
+  "set": "passage_questions",
+  "query": "What is the definition of radiculopathy in the context of facet joint interventions for pain management?",
+  "source_span": 8569,
+  "relevant_spans": [
+   8569,
+   8887
+  ],
+  "query_term_overlap": 0.444
+ },
+ {
+  "id": "B077",
+  "set": "passage_questions",
+  "query": "What conditions are covered by Medicare for ESR testing?",
+  "source_span": 2229,
+  "relevant_spans": [
+   2229
+  ],
+  "query_term_overlap": 0.667
+ },
+ {
+  "id": "B078",
+  "set": "passage_questions",
+  "query": "What are the indications for cardiac computed tomography and angiography (CCTA) that are covered by Medicare?",
+  "source_span": 383,
+  "relevant_spans": [
+   383
+  ],
+  "query_term_overlap": 0.111
+ },
+ {
+  "id": "B079",
+  "set": "passage_questions",
+  "query": "What is the purpose of Magnetic Resonance Angiography (MRA) in diagnosing vascular conditions?",
+  "source_span": 3077,
+  "relevant_spans": [
+   3077
+  ],
+  "query_term_overlap": 0.444
+ },
+ {
+  "id": "B080",
+  "set": "passage_questions",
+  "query": "What conditions may require specific organ challenge tests to support a clinical diagnosis?",
+  "source_span": 59,
+  "relevant_spans": [
+   59,
+   6056
+  ],
+  "query_term_overlap": 0.9
+ },
+ {
+  "id": "B081",
+  "set": "passage_questions",
+  "query": "What conditions must be met for intraoperative neurophysiological testing to be considered beneficial and covered under Medicare?",
+  "source_span": 4325,
+  "relevant_spans": [
+   4325
+  ],
+  "query_term_overlap": 0.455
+ },
+ {
+  "id": "B082",
+  "set": "passage_questions",
+  "query": "What is the rationale for using molecular syndromic panels for infectious disease testing in reducing unnecessary diagnostic procedures and hospital length of stay?",
+  "source_span": 9190,
+  "relevant_spans": [
+   9118,
+   9190,
+   9312,
+   9354
+  ],
+  "query_term_overlap": 0.625
+ },
+ {
+  "id": "B083",
+  "set": "passage_questions",
+  "query": "What is the frequency limit for retinal exams for patients with active treatment or rapid deterioration conditions?",
+  "source_span": 1222,
+  "relevant_spans": [
+   1222,
+   4595
+  ],
+  "query_term_overlap": 0.727
+ },
+ {
+  "id": "B084",
+  "set": "passage_questions",
+  "query": "What is the recommended interval between trigger point injections for a patient in the diagnostic phase?",
+  "source_span": 4408,
+  "relevant_spans": [
+   1790,
+   4408
+  ],
+  "query_term_overlap": 0.6
+ },
+ {
+  "id": "B085",
+  "set": "passage_questions",
+  "query": "What documentation is required for family psychotherapy services to be covered under Medicare?",
+  "source_span": 22,
+  "relevant_spans": [
+   22
+  ],
+  "query_term_overlap": 0.333
+ },
+ {
+  "id": "B086",
+  "set": "passage_questions",
+  "query": "What materials lack sufficient clinical evidence to be considered reasonable and necessary for surgical dressings?",
+  "source_span": 1709,
+  "relevant_spans": [
+   1709
+  ],
+  "query_term_overlap": 0.818
+ },
+ {
+  "id": "B087",
+  "set": "passage_questions",
+  "query": "What is included in Medicare coverage for bone marrow or peripheral blood stem cell transplantation?",
+  "source_span": 14294,
+  "relevant_spans": [
+   14294
+  ],
+  "query_term_overlap": 0.909
+ },
+ {
+  "id": "B088",
+  "set": "passage_questions",
+  "query": "What is the Medicare coverage policy for biofeedback training in individual psychophysiological therapy?",
+  "source_span": 2962,
+  "relevant_spans": [
+   2962
+  ],
+  "query_term_overlap": 0.778
+ },
+ {
+  "id": "B089",
+  "set": "passage_questions",
+  "query": "What is the typical frequency of follow-up visits for L-Dopa therapy after the initial initiation period?",
+  "source_span": 13587,
+  "relevant_spans": [
+   13587
+  ],
+  "query_term_overlap": 0.5
+ },
+ {
+  "id": "B090",
+  "set": "passage_questions",
+  "query": "What are the potential uses of amniotic and placental-derived products in musculoskeletal indications?",
+  "source_span": 11524,
+  "relevant_spans": [
+   11466,
+   11524
+  ],
+  "query_term_overlap": 0.444
+ },
+ {
+  "id": "B091",
+  "set": "passage_questions",
+  "query": "Can blood donation services be billed separately under Medicare Part B?",
+  "source_span": 13642,
+  "relevant_spans": [
+   13642
+  ],
+  "query_term_overlap": 0.75
+ },
+ {
+  "id": "B092",
+  "set": "passage_questions",
+  "query": "What is a specific indication for the use of White Cell Colony Stimulating Factors in patients with certain types of cancer or blood disorders?",
+  "source_span": 6912,
+  "relevant_spans": [
+   6912
+  ],
+  "query_term_overlap": 0.267
+ },
+ {
+  "id": "B093",
+  "set": "passage_questions",
+  "query": "What is the recommended dose of botulinum toxin for anal fissure treatment after initial treatment?",
+  "source_span": 11181,
+  "relevant_spans": [
+   5093,
+   5201,
+   11072,
+   11181,
+   11345,
+   11633
+  ],
+  "query_term_overlap": 0.7
+ },
+ {
+  "id": "B094",
+  "set": "passage_questions",
+  "query": "What evidence supports the use of the Prosigna test for predicting breast cancer recurrence in patients with estrogen-receptor positive tumors?",
+  "source_span": 5371,
+  "relevant_spans": [
+   5371
+  ],
+  "query_term_overlap": 0.533
+ },
+ {
+  "id": "B095",
+  "set": "passage_questions",
+  "query": "What is the current survival rate for ovarian cancer if detected at an early stage?",
+  "source_span": 7959,
+  "relevant_spans": [
+   7959
+  ],
+  "query_term_overlap": 0.889
+ },
+ {
+  "id": "B096",
+  "set": "passage_questions",
+  "query": "What are the potential risks associated with the use of rituximab in patients?",
+  "source_span": 9824,
+  "relevant_spans": [
+   9824
+  ],
+  "query_term_overlap": 0.571
+ },
+ {
+  "id": "B097",
+  "set": "passage_questions",
+  "query": "What is the safety profile of amniotic and placental tissue product injections for musculoskeletal conditions like plantar fasciitis and lower extremity osteoarthritis?",
+  "source_span": 9559,
+  "relevant_spans": [
+   9559,
+   9650,
+   10553,
+   10689
+  ],
+  "query_term_overlap": 0.688
+ },
+ {
+  "id": "B098",
+  "set": "passage_questions",
+  "query": "What is the primary function of the vestibular system in the body?",
+  "source_span": 2122,
+  "relevant_spans": [
+   2122
+  ],
+  "query_term_overlap": 0.667
+ },
+ {
+  "id": "B099",
+  "set": "passage_questions",
+  "query": "What is the standard for diagnosing obstructive sleep apnea (OSA) through polysomnography (PSG)?",
+  "source_span": 6724,
+  "relevant_spans": [
+   6671,
+   6696,
+   6724
+  ],
+  "query_term_overlap": 0.8
+ },
+ {
+  "id": "B100",
+  "set": "passage_questions",
+  "query": "What is the criteria for performing urine drug testing in emergency room or urgent care settings?",
+  "source_span": 10630,
+  "relevant_spans": [
+   5851,
+   6491,
+   10630
+  ],
+  "query_term_overlap": 0.818
+ },
+ {
+  "id": "B101",
+  "set": "passage_questions",
+  "query": "What documentation requirements must be met for removal of benign skin lesions?",
+  "source_span": 4208,
+  "relevant_spans": [
+   4208
+  ],
+  "query_term_overlap": 0.75
+ },
+ {
+  "id": "B102",
+  "set": "passage_questions",
+  "query": "What documentation is required to support treatment plan updates for a psychiatric inpatient hospitalization?",
+  "source_span": 2668,
+  "relevant_spans": [
+   2668
+  ],
+  "query_term_overlap": 0.4
+ },
+ {
+  "id": "B103",
+  "set": "passage_questions",
+  "query": "Can TENS devices be considered hospital supplies for inpatient coverage under Part A?",
+  "source_span": 13615,
+  "relevant_spans": [
+   13615
+  ],
+  "query_term_overlap": 0.889
+ },
+ {
+  "id": "B104",
+  "set": "passage_questions",
+  "query": "What is the Medicare policy on germline genetic testing for the same genetic information in a beneficiary?",
+  "source_span": 7941,
+  "relevant_spans": [
+   7785,
+   7813,
+   7941,
+   8113
+  ],
+  "query_term_overlap": 0.778
+ },
+ {
+  "id": "B105",
+  "set": "passage_questions",
+  "query": "What is the minimum time period after initiating respiratory assist device therapy that Medicare requires a re-evaluation for continued coverage?",
+  "source_span": 1504,
+  "relevant_spans": [
+   1504
+  ],
+  "query_term_overlap": 0.625
+ },
+ {
+  "id": "B106",
+  "set": "passage_questions",
+  "query": "What is the specific patient population for which genomic sequence analysis panels are covered by Medicare?",
+  "source_span": 7421,
+  "relevant_spans": [
+   7421
+  ],
+  "query_term_overlap": 0.7
+ },
+ {
+  "id": "B107",
+  "set": "passage_questions",
+  "query": "What is the requirement for a patient to receive a second thermal facet joint RFA procedure?",
+  "source_span": 5732,
+  "relevant_spans": [
+   1880,
+   4120,
+   5732,
+   8615,
+   8692
+  ],
+  "query_term_overlap": 0.5
+ },
+ {
+  "id": "B108",
+  "set": "passage_questions",
+  "query": "What is the maximum dose of botulinum toxin allowed per axilla for initial administration?",
+  "source_span": 11107,
+  "relevant_spans": [
+   5128,
+   5236,
+   11107,
+   11216,
+   11380,
+   11667
+  ],
+  "query_term_overlap": 0.556
+ },
+ {
+  "id": "B109",
+  "set": "passage_questions",
+  "query": "What documentation is required to support the use of Stereotactic Body Radiation Therapy (SBRT) for certain cancers or target areas in a Medicare claim?",
+  "source_span": 10518,
+  "relevant_spans": [
+   10518
+  ],
+  "query_term_overlap": 0.562
+ },
+ {
+  "id": "B110",
+  "set": "passage_questions",
+  "query": "What is the role of ultrasound in diagnosing and monitoring renal and bladder conditions?",
+  "source_span": 3752,
+  "relevant_spans": [
+   3752
+  ],
+  "query_term_overlap": 0.375
+ },
+ {
+  "id": "B111",
+  "set": "passage_questions",
+  "query": "What are the required facilities and staffing for Mohs micrographic surgery?",
+  "source_span": 4220,
+  "relevant_spans": [
+   1053,
+   4220,
+   5477
+  ],
+  "query_term_overlap": 0.571
+ },
+ {
+  "id": "B112",
+  "set": "passage_questions",
+  "query": "What is the condition that requires enteral nutrition to be medically necessary?",
+  "source_span": 9044,
+  "relevant_spans": [
+   9044
+  ],
+  "query_term_overlap": 0.714
+ },
+ {
+  "id": "B113",
+  "set": "passage_questions",
+  "query": "What is the Medicare coverage policy for peripheral nerve injections and procedures for chronic pain?",
+  "source_span": 12588,
+  "relevant_spans": [
+   12588
+  ],
+  "query_term_overlap": 0.6
+ },
+ {
+  "id": "B114",
+  "set": "passage_questions",
+  "query": "What is the criteria for medically necessary BRCA genetic testing for cancer patients?",
+  "source_span": 4293,
+  "relevant_spans": [
+   4293
+  ],
+  "query_term_overlap": 0.889
+ },
+ {
+  "id": "B115",
+  "set": "passage_questions",
+  "query": "What documentation requirements must be met for biomarker testing services to be covered under Medicare?",
+  "source_span": 4706,
+  "relevant_spans": [
+   4706
+  ],
+  "query_term_overlap": 0.6
+ },
+ {
+  "id": "B116",
+  "set": "passage_questions",
+  "query": "What is the condition that requires a scheduled change frequency of more than once per month to justify a covered indwelling catheter?",
+  "source_span": 1545,
+  "relevant_spans": [
+   1545
+  ],
+  "query_term_overlap": 0.769
+ },
+ {
+  "id": "B117",
+  "set": "passage_questions",
+  "query": "What is the alternative testing option when Guardant360 assay results are insufficient or not detected?",
+  "source_span": 7584,
+  "relevant_spans": [
+   7584
+  ],
+  "query_term_overlap": 0.583
+ },
+ {
+  "id": "B118",
+  "set": "passage_questions",
+  "query": "What documentation is required to justify a second test for a biomarker when the first test result is inconclusive or negative?",
+  "source_span": 8228,
+  "relevant_spans": [
+   8200,
+   8228,
+   8320
+  ],
+  "query_term_overlap": 0.5
+ },
+ {
+  "id": "B119",
+  "set": "passage_questions",
+  "query": "What is the specific type of plethysmography that is covered under Category I for Medicare coverage?",
+  "source_span": 13666,
+  "relevant_spans": [
+   13666
+  ],
+  "query_term_overlap": 0.778
+ },
+ {
+  "id": "B120",
+  "set": "passage_questions",
+  "query": "What is the primary function of Coenzyme Q10 in the body?",
+  "source_span": 6860,
+  "relevant_spans": [
+   6830,
+   6845,
+   6860
+  ],
+  "query_term_overlap": 0.333
+ },
+ {
+  "id": "B121",
+  "set": "passage_questions",
+  "query": "What is the recanalization rate for endovascular stroke therapy?",
+  "source_span": 8352,
+  "relevant_spans": [
+   8352,
+   8407
+  ],
+  "query_term_overlap": 0.833
+ },
+ {
+  "id": "B122",
+  "set": "passage_questions",
+  "query": "What is the condition for continued Medicare coverage of the Oncotype DX Breast Cancer test for DCIS patients?",
+  "source_span": 6792,
+  "relevant_spans": [
+   6748,
+   6786,
+   6792,
+   6924
+  ],
+  "query_term_overlap": 0.667
+ },
+ {
+  "id": "B123",
+  "set": "passage_questions",
+  "query": "What is the sensitivity and specificity of urinary fluorescence in situ hybridization (uFISH) for detecting bladder cancer in primary hematuria?",
+  "source_span": 10063,
+  "relevant_spans": [
+   9951,
+   10063
+  ],
+  "query_term_overlap": 0.692
+ },
+ {
+  "id": "B124",
+  "set": "passage_questions",
+  "query": "What are the specific medical conditions that qualify for Medicare coverage of reduction mammoplasty?",
+  "source_span": 393,
+  "relevant_spans": [
+   393
+  ],
+  "query_term_overlap": 0.556
+ },
+ {
+  "id": "B125",
+  "set": "passage_questions",
+  "query": "What is the Medicare coverage criteria for endovenous ablation of varicose veins?",
+  "source_span": 596,
+  "relevant_spans": [
+   596
+  ],
+  "query_term_overlap": 0.625
+ },
+ {
+  "id": "B126",
+  "set": "passage_questions",
+  "query": "What cosmetic procedures are considered reconstructive under Medicare?",
+  "source_span": 10417,
+  "relevant_spans": [
+   10417
+  ],
+  "query_term_overlap": 0.429
+ },
+ {
+  "id": "B127",
+  "set": "passage_questions",
+  "query": "What is the regulatory framework for laboratory testing in the US, specifically for urine drug testing?",
+  "source_span": 5538,
+  "relevant_spans": [
+   5538
+  ],
+  "query_term_overlap": 0.333
+ },
+ {
+  "id": "B128",
+  "set": "passage_questions",
+  "query": "What documentation is required for debridement of multiple mycotic nails?",
+  "source_span": 4492,
+  "relevant_spans": [
+   4492
+  ],
+  "query_term_overlap": 0.429
+ },
+ {
+  "id": "B129",
+  "set": "passage_questions",
+  "query": "What type of sleep testing devices are covered for the diagnosis of OSA in Medicare beneficiaries?",
+  "source_span": 6697,
+  "relevant_spans": [
+   6672,
+   6697,
+   6725
+  ],
+  "query_term_overlap": 0.8
+ },
+ {
+  "id": "B130",
+  "set": "passage_questions",
+  "query": "What is the difference between a Transforaminal Epidural Steroid Injection and a Selective Nerve Root Block?",
+  "source_span": 9735,
+  "relevant_spans": [
+   9225,
+   9282,
+   9735
+  ],
+  "query_term_overlap": 0.727
+ },
+ {
+  "id": "B131",
+  "set": "passage_questions",
+  "query": "What is the minimum duration of pain improvement required to justify a repeat epidural steroid injection?",
+  "source_span": 6758,
+  "relevant_spans": [
+   1758,
+   6758,
+   9137,
+   9213,
+   9270,
+   9389,
+   9722
+  ],
+  "query_term_overlap": 0.636
+ },
+ {
+  "id": "B132",
+  "set": "passage_questions",
+  "query": "What is the frequency for follow-up testing for patients with high-grade carotid stenosis?",
+  "source_span": 5396,
+  "relevant_spans": [
+   5396
+  ],
+  "query_term_overlap": 0.8
+ },
+ {
+  "id": "B133",
+  "set": "passage_questions",
+  "query": "What documentation is required for a Medicare urine drug test to be considered reasonable and necessary?",
+  "source_span": 6489,
+  "relevant_spans": [
+   3902,
+   5553,
+   5849,
+   6489,
+   10628
+  ],
+  "query_term_overlap": 0.4
+ },
+ {
+  "id": "B134",
+  "set": "passage_questions",
+  "query": "Is collagen meniscus implant coverage denied for meniscal injuries?",
+  "source_span": 14149,
+  "relevant_spans": [
+   14149
+  ],
+  "query_term_overlap": 0.714
+ },
+ {
+  "id": "B135",
+  "set": "passage_questions",
+  "query": "What is the Medicare coverage policy for dexamethasone inserts used to treat ocular inflammation and pain following ophthalmic surgery?",
+  "source_span": 8685,
+  "relevant_spans": [
+   8685
+  ],
+  "query_term_overlap": 0.714
+ },
+ {
+  "id": "B136",
+  "set": "passage_questions",
+  "query": "What documentation is required for Medicare coverage of durable medical equipment base items that require a written order prior to delivery?",
+  "source_span": 1306,
+  "relevant_spans": [
+   134,
+   142,
+   992,
+   1002,
+   1074,
+   1167,
+   1174,
+   1196,
+   1259,
+   1274,
+   1293,
+   1306,
+   1356,
+   1364,
+   1399,
+   1484,
+   1508,
+   1524,
+   1536,
+   1561,
+   1581,
+   1595,
+   1617,
+   1640,
+   1648,
+   1679,
+   1716,
+   4044,
+   6065,
+   9036
+  ],
+  "query_term_overlap": 0.733
+ },
+ {
+  "id": "B137",
+  "set": "passage_questions",
+  "query": "What are the specific conditions under which Medicare will cover the use of a genomic classifier assay for prostate cancer treatment?",
+  "source_span": 8118,
+  "relevant_spans": [
+   7818,
+   7859,
+   7934,
+   8118
+  ],
+  "query_term_overlap": 0.308
+ },
+ {
+  "id": "B138",
+  "set": "passage_questions",
+  "query": "What credentials are required for a sleep technician to perform polysomnography and other sleep studies?",
+  "source_span": 6681,
+  "relevant_spans": [
+   6681
+  ],
+  "query_term_overlap": 0.625
+ },
+ {
+  "id": "B139",
+  "set": "passage_questions",
+  "query": "What is the criteria for determining the need for debridement in wound care?",
+  "source_span": 8913,
+  "relevant_spans": [
+   8913
+  ],
+  "query_term_overlap": 0.429
+ },
+ {
+  "id": "B140",
+  "set": "passage_questions",
+  "query": "What is the current Medicare coverage policy for percutaneous vertebral augmentation (PVA) for vertebral compression fractures (VCF) in patients with incapacitating pain?",
+  "source_span": 7643,
+  "relevant_spans": [
+   573,
+   2807,
+   4265,
+   5027,
+   7643,
+   7660,
+   8520
+  ],
+  "query_term_overlap": 0.467
+ },
+ {
+  "id": "B141",
+  "set": "passage_questions",
+  "query": "What is the recommended testing for patients with suspected primary myelofibrosis despite a positive BCR-ABL result?",
+  "source_span": 11774,
+  "relevant_spans": [
+   11774,
+   11784,
+   11868,
+   11878
+  ],
+  "query_term_overlap": 0.583
+ },
+ {
+  "id": "B142",
+  "set": "passage_questions",
+  "query": "What conditions qualify for massage therapy in home health care?",
+  "source_span": 3573,
+  "relevant_spans": [
+   3573
+  ],
+  "query_term_overlap": 0.375
+ },
+ {
+  "id": "B143",
+  "set": "passage_questions",
+  "query": "What is the specific indication for botulinum toxin injections for achalasia?",
+  "source_span": 5087,
+  "relevant_spans": [
+   5087,
+   5195,
+   11066,
+   11175,
+   11339,
+   11627
+  ],
+  "query_term_overlap": 0.857
+ },
+ {
+  "id": "B144",
+  "set": "passage_questions",
+  "query": "What documentation is required to support the need for a hospital bed for positioning due to a medical condition?",
+  "source_span": 13892,
+  "relevant_spans": [
+   13892
+  ],
+  "query_term_overlap": 0.727
+ },
+ {
+  "id": "B145",
+  "set": "passage_questions",
+  "query": "What is the current Medicare coverage policy regarding the use of Non-Invasive Fractional Flow Reserve (FFR) tests for ischemic heart disease?",
+  "source_span": 7805,
+  "relevant_spans": [
+   7805,
+   8249,
+   8608,
+   8866,
+   9472
+  ],
+  "query_term_overlap": 0.118
+ },
+ {
+  "id": "B146",
+  "set": "passage_questions",
+  "query": "What is the clinical utility of a biomarker test in pain management?",
+  "source_span": 10661,
+  "relevant_spans": [
+   10661
+  ],
+  "query_term_overlap": 0.857
+ },
+ {
+  "id": "B147",
+  "set": "passage_questions",
+  "query": "What is the typical approach to determining the optimal dose of subcutaneous immunotherapy for patients of different ages and sizes?",
+  "source_span": 11961,
+  "relevant_spans": [
+   6248,
+   11889,
+   11913,
+   11937,
+   11961
+  ],
+  "query_term_overlap": 0.5
+ },
+ {
+  "id": "B148",
+  "set": "passage_questions",
+  "query": "How do I ensure that my clinical trial protocol is inclusive of traditionally underrepresented groups in the Medicare population?",
+  "source_span": 14333,
+  "relevant_spans": [
+   13912,
+   14231,
+   14250,
+   14282,
+   14304,
+   14333
+  ],
+  "query_term_overlap": 0.692
+ },
+ {
+  "id": "B149",
+  "set": "passage_questions",
+  "query": "What is the current standard for routine surveillance biopsies in kidney transplant patients?",
+  "source_span": 12033,
+  "relevant_spans": [
+   11985,
+   12009,
+   12033,
+   12057,
+   12358
+  ],
+  "query_term_overlap": 0.778
+ }
+]

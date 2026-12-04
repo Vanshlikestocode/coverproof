@@ -1,0 +1,12 @@
+.venv
+data
+frontend
+tests
+assets
+docs
+**/__pycache__
+**/*.db
+.env*
+.vercel
+ai-engine/scripts
+ai-engine/artifacts/checker_pairs.json

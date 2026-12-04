@@ -1,0 +1,69 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: appealwise
+          POSTGRES_PASSWORD: appealwise
+          POSTGRES_DB: appealwise
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U appealwise" --health-interval 3s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt pytest ruff pip-audit
+      - run: ruff check . && ruff format --check .
+      - name: Tests on SQLite (engine + API)
+        run: pytest tests -q
+      - name: API tests on Postgres
+        run: pytest tests/test_api.py -q
+        env: { DATABASE_URL: "postgresql://appealwise:appealwise@localhost:5432/appealwise" }
+      - name: Dependency audit (serving)
+        run: pip-audit -r requirements.txt
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frontend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - run: npm ci
+      - run: npm run lint
+      - run: npx tsc --noEmit
+      - run: node --experimental-strip-types src/lib/validation.test.ts
+      - run: npm run build
+      - run: npm audit --omit=dev
+
+  e2e:
+    needs: [python, frontend]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: frontend/package-lock.json }
+      - run: pip install -r requirements.txt playwright && playwright install chromium
+      - name: Start API
+        working-directory: backend
+        run: uvicorn app.main:app --port 8000 &
+        env: { JWT_SECRET: ci-only-secret-0123456789abcdefghijklmnop, LLM_ENABLED: "false" }
+      - name: Build and start web
+        working-directory: frontend
+        run: npm ci && npm run build && (npx next start -p 3000 &) && npx --no-install wait-on -t 90000 http://localhost:3000 http://localhost:8000/api/health
+        env: { NEXT_PUBLIC_API_URL: "http://localhost:8000" }
+      - run: python tests/e2e/journey.py --web http://localhost:3000 --no-screens --bundled-chromium

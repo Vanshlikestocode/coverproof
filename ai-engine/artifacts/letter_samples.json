@@ -1,0 +1,424 @@
+[
+ {
+  "case": "A000",
+  "letter": "December 04, 2026\n\n[Medicare Administrative Contractor], Redetermination Unit\n\nRe: Request for redetermination of denied claim for prolotherapy (M0076)\nBeneficiary: [Beneficiary name]   Medicare number: [MBI]   Claim number: [Claim number]   Date of service: [Date]\n\nTo whom it may concern:\n\nWe request a redetermination of the denied claim for prolotherapy (M0076). The denied service is prolotherapy (M0076), billed for the diagnosis on the claim. Reason given: Not medically necessary[1]. Medicare covers these tests when they are reasonable and necessary for the diagnosis or treatment of the following conditions:[2]. Title XVIII of the Social Security Act, section 1862(a)(1)(A)[1]. This section allows coverage and payment for only those services that are considered to be medically reasonable and necessary[1]. Title XVIII of the Social Security Act, section 1833(e)[1]. Medicare payment for any claim which lacks the necessary information to process the claim[1]. Title XVIII of the Social Security Act, section 1862 (a)(7) excludes routine physical evaluations[1]. 30.3 - Acupuncture[1]. 150.6 -Vitamin B12 Injections to Strengthen Tendons, Ligaments, etc of the Foot[1].\n\nFor these reasons, we ask that the denial be reversed and the claim reprocessed for payment. Supporting medical records are enclosed.\n\nSincerely,\n\n[Provider name and signature]\n\nReferences\n[1] L35249: Nerve Blocks for Peripheral Neuropathy. CMS national coverage policy, passage beginning \"Title XVIII of the Social Security Act, section...\". Effective 2026-05-07. https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=35249\n[2] NCD 190.3: Cytogenetic Studies. Indications and limitations of coverage, passage beginning \"Medicare covers these tests when they are reasonable...\". Effective 1998-07-16. https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=198\n",
+  "sentences": [
+   {
+    "text": "The claim for prolotherapy (M0076) was denied because it is not deemed medically necessary, as stated in the payer's reason code CO-50.",
+    "cites": [],
+    "supported": false,
+    "repaired": false,
+    "reasons": [
+     "cites no source"
+    ],
+    "lexical": 0.0,
+    "semantic": null,
+    "evidence": {}
+   },
+   {
+    "text": "Medicare covers cytogenetic studies when they are reasonable and necessary for the diagnosis or treatment of genetic disorders, such as mongolism, in a fetus, citing NCD 190.3 Cytogenetic Studies.",
+    "cites": [],
+    "supported": false,
+    "repaired": false,
+    "reasons": [
+     "cites no source"
+    ],
+    "lexical": 0.0,
+    "semantic": null,
+    "evidence": {}
+   },
+   {
+    "text": "Prolotherapy is excluded from coverage because its medical effectiveness has not been verified by scientifically controlled studies, according to NCD 150.7 Prolotherapy, Joint Sclerotherapy, and Ligamentous Injections with Sclerosing Agents.",
+    "cites": [],
+    "supported": false,
+    "repaired": false,
+    "reasons": [
+     "cites no source"
+    ],
+    "lexical": 0.0,
+    "semantic": null,
+    "evidence": {}
+   },
+   {
+    "text": "The denied service is prolotherapy (M0076), billed for the diagnosis on the claim.",
+    "cites": [
+     "F1"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": null,
+    "evidence": {
+     "F1": "The denied service is prolotherapy (M0076), billed for the diagnosis on the claim."
+    }
+   },
+   {
+    "text": "Reason given: Not medically necessary.",
+    "cites": [
+     "P2",
+     "F2"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 0.033,
+    "evidence": {
+     "P2": "This section allows coverage and payment for only those services that are considered to be medically reasonable and necessary.",
+     "F2": "Not medically necessary."
+    }
+   },
+   {
+    "text": "Medicare covers these tests when they are reasonable and necessary for the diagnosis or treatment of the following conditions:",
+    "cites": [
+     "P1"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 1.0,
+    "evidence": {
+     "P1": "Medicare covers these tests when they are reasonable and necessary for the diagnosis or treatment of the following conditions:"
+    }
+   },
+   {
+    "text": "Title XVIII of the Social Security Act, section 1862(a)(1)(A).",
+    "cites": [
+     "P2"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 1.0,
+    "evidence": {
+     "P2": "Title XVIII of the Social Security Act, section 1862(a)(1)(A)."
+    }
+   },
+   {
+    "text": "This section allows coverage and payment for only those services that are considered to be medically reasonable and necessary.",
+    "cites": [
+     "P2"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 1.0,
+    "evidence": {
+     "P2": "This section allows coverage and payment for only those services that are considered to be medically reasonable and necessary."
+    }
+   },
+   {
+    "text": "Title XVIII of the Social Security Act, section 1833(e).",
+    "cites": [
+     "P2"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 1.0,
+    "evidence": {
+     "P2": "Title XVIII of the Social Security Act, section 1833(e)."
+    }
+   },
+   {
+    "text": "Medicare payment for any claim which lacks the necessary information to process the claim.",
+    "cites": [
+     "P2"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 0.999,
+    "evidence": {
+     "P2": "This section prohibits Medicare payment for any claim which lacks the necessary information to process the claim."
+    }
+   },
+   {
+    "text": "Title XVIII of the Social Security Act, section 1862 (a)(7) excludes routine physical evaluations.",
+    "cites": [
+     "P2"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 1.0,
+    "evidence": {
+     "P2": "Title XVIII of the Social Security Act, section 1862 (a)(7) excludes routine physical evaluations."
+    }
+   },
+   {
+    "text": "30.3 - Acupuncture",
+    "cites": [
+     "P2"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 0.158,
+    "evidence": {
+     "P2": "30.3 - Acupuncture"
+    }
+   },
+   {
+    "text": "150.6 -Vitamin B12 Injections to Strengthen Tendons, Ligaments, etc of the Foot",
+    "cites": [
+     "P2"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 0.998,
+    "evidence": {
+     "P2": "150.6 -Vitamin B12 Injections to Strengthen Tendons, Ligaments, etc of the Foot"
+    }
+   }
+  ]
+ },
+ {
+  "case": "A001",
+  "letter": "December 04, 2026\n\n[Medicare Administrative Contractor], Redetermination Unit\n\nRe: Request for redetermination of denied claim for electrical stimulation, (unattended), to one or more areas, for wound care other than described in g0281 (G0282)\nBeneficiary: [Beneficiary name]   Medicare number: [MBI]   Claim number: [Claim number]   Date of service: [Date]\n\nTo whom it may concern:\n\nWe request a redetermination of the denied claim for electrical stimulation, (unattended), to one or more areas, for wound care other than described in g0281 (G0282). (F1) The denied service is electrical stimulation, (unattended), to one or more areas, for wound care other than described in g0281 (G0282), billed for the diagnosis on the claim. (P1) L33942 Physical Therapy - Home Health. Coverage indications, limitations and/or medical necessity.\n- Electrical stimulation (unattended), to one or more areas, for wound care other than described in HCPCS G0281\n- Electrical stimulation modalities (refer to CMS' NCD Section 270 for Wound Treatment) for the treatment of:\n- Stage I or stage II wounds[1]. (P2) L33942 Physical Therapy - Home Health. Coverage indications, limitations and/or medical necessity.\nElectrical stimulation (unattended), to one or more areas for indication(s) other than wound care, as part of a therapy plan of care\nTENS is used primarily for pain control[2]. (P3) L33631 Outpatient Physical and Occupational Therapy Services. Coverage indications, limitations and/or medical necessity.\nElectrical stimulation (unattended), to one or more areas for indication(s) other than wound care, as part of a therapy plan of care[3]. (P4) L34049 Outpatient Physical and Occupational Therapy Services. Coverage indications, limitations and/or medical necessity.\nElectrical stimulation, (unattended), to one or more areas, for chronic stage III and stage IV pressure ulcers, arterial ulcers, diabetic ulcers, and venous stasis ulcers not demonstrating measurable signs of healing after 30 days of conventional care, as part of a therapy plan of care[4]. (P5) L34049 Outpatient Physical and Occupational Therapy Services. Coverage indications, limitations and/or medical necessity.\nMost non-wound care electrical stimulation treatment provided in therapy is often provided in a supervised manner (after skilled application by the qualified professional/auxiliary personnel) without constant, direct contact required throughout the treatment[5]. (P6) L33631 Outpatient Physical and Occupational Therapy Services. Coverage indications, limitations and/or medical necessity.\nProsthetic training includes preparation of the stump, skin care, modification of prosthetic fit (revisions to socket liner or stump socks), and initial mobility and functional activity training[6].\n\nFor these reasons, we ask that the denial be reversed and the claim reprocessed for payment. Supporting medical records are enclosed.\n\nSincerely,\n\n[Provider name and signature]\n\nReferences\n[1] L33942: Physical Therapy - Home Health. Coverage indications, limitations and/or medical necessity, passage beginning \"Electrical stimulation (unattended), to one or more areas,...\". Effective 2026-08-06. https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33942\n[2] L33942: Physical Therapy - Home Health. Coverage indications, limitations and/or medical necessity, passage beginning \"Electrical stimulation (unattended), to one or more areas...\". Effective 2026-08-06. https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33942\n[3] L33631: Outpatient Physical and Occupational Therapy Services. Coverage indications, limitations and/or medical necessity, passage beginning \"Electrical stimulation (unattended), to one or more areas...\". Effective 2026-04-01. https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33631\n[4] L34049: Outpatient Physical and Occupational Therapy Services. Coverage indications, limitations and/or medical necessity, passage beginning \"Electrical stimulation, (unattended), to one or more areas,...\". Effective 2026-06-04. https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34049\n[5] L34049: Outpatient Physical and Occupational Therapy Services. Coverage indications, limitations and/or medical necessity, passage beginning \"Most non-wound care electrical stimulation treatment provided in...\". Effective 2026-06-04. https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=34049\n[6] L33631: Outpatient Physical and Occupational Therapy Services. Coverage indications, limitations and/or medical necessity, passage beginning \"Prosthetic training includes preparation of the stump, skin...\". Effective 2026-04-01. https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=33631\n",
+  "sentences": [
+   {
+    "text": "The claim was denied for electrical stimulation (unattended), to one or more areas, for wound care other than described in g0281 (G0282) because it is not deemed medically necessary by the payer, as stated in CO-50.",
+    "cites": [],
+    "supported": false,
+    "repaired": false,
+    "reasons": [
+     "cites no source"
+    ],
+    "lexical": 0.0,
+    "semantic": null,
+    "evidence": {}
+   },
+   {
+    "text": "Electrical stimulation (unattended), to one or more areas, for indication(s) other than wound care, should be utilized with appropriate therapeutic procedures to effect continued improvement, as per CMS' NCD Section 270 for Wound Treatment.",
+    "cites": [],
+    "supported": false,
+    "repaired": false,
+    "reasons": [
+     "cites no source"
+    ],
+    "lexical": 0.0,
+    "semantic": null,
+    "evidence": {}
+   },
+   {
+    "text": "(F1) The denied service is electrical stimulation, (unattended), to one or more areas, for wound care other than described in g0281 (G0282), billed for the diagnosis on the claim.",
+    "cites": [
+     "F1"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 0.923,
+    "semantic": null,
+    "evidence": {
+     "F1": "The denied service is electrical stimulation, (unattended), to one or more areas, for wound care other than described in g0281 (G0282), billed for the diagnosis on the claim."
+    }
+   },
+   {
+    "text": "(P1) L33942 Physical Therapy - Home Health. Coverage indications, limitations and/or medical necessity.\n- Electrical stimulation (unattended), to one or more areas, for wound care other than described in HCPCS G0281\n- Electrical stimulation modalities (refer to CMS' NCD Section 270 for Wound Treatment) for the treatment of:\n- Stage I or stage II wounds",
+    "cites": [
+     "P1"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 0.96,
+    "semantic": 0.999,
+    "evidence": {
+     "P1": "- Electrical stimulation (unattended), to one or more areas, for wound care other than described in HCPCS G0281"
+    }
+   },
+   {
+    "text": "(P2) L33942 Physical Therapy - Home Health. Coverage indications, limitations and/or medical necessity.\nElectrical stimulation (unattended), to one or more areas for indication(s) other than wound care, as part of a therapy plan of care\nTENS is used primarily for pain control.",
+    "cites": [
+     "P2"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 0.955,
+    "semantic": 1.0,
+    "evidence": {
+     "P2": "Electrical stimulation (unattended), to one or more areas for indication(s) other than wound care, as part of a therapy plan of care"
+    }
+   },
+   {
+    "text": "(P3) L33631 Outpatient Physical and Occupational Therapy Services. Coverage indications, limitations and/or medical necessity.\nElectrical stimulation (unattended), to one or more areas for indication(s) other than wound care, as part of a therapy plan of care",
+    "cites": [
+     "P3"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 0.941,
+    "semantic": 1.0,
+    "evidence": {
+     "P3": "Electrical stimulation (unattended), to one or more areas for indication(s) other than wound care, as part of a therapy plan of care"
+    }
+   },
+   {
+    "text": "(P4) L34049 Outpatient Physical and Occupational Therapy Services. Coverage indications, limitations and/or medical necessity.\nElectrical stimulation, (unattended), to one or more areas, for chronic stage III and stage IV pressure ulcers, arterial ulcers, diabetic ulcers, and venous stasis ulcers not demonstrating measurable signs of healing after 30 days of conventional care, as part of a therapy plan of care",
+    "cites": [
+     "P4"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 0.971,
+    "semantic": 0.999,
+    "evidence": {
+     "P4": "Electrical stimulation, (unattended), to one or more areas, for chronic stage III and stage IV pressure ulcers, arterial ulcers, diabetic ulcers, and venous stasis ulcers not demonstrating measurable signs of healing after 30 days of conventional care, as part of a therapy plan of care"
+    }
+   },
+   {
+    "text": "(P5) L34049 Outpatient Physical and Occupational Therapy Services. Coverage indications, limitations and/or medical necessity.\nMost non-wound care electrical stimulation treatment provided in therapy is often provided in a supervised manner (after skilled application by the qualified professional/auxiliary personnel) without constant, direct contact required throughout the treatment.",
+    "cites": [
+     "P5"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 0.968,
+    "semantic": 1.0,
+    "evidence": {
+     "P5": "Most non-wound care electrical stimulation treatment provided in therapy is often provided in a supervised manner (after skilled application by the qualified professional/auxiliary personnel) without constant, direct contact required throughout the treatment."
+    }
+   },
+   {
+    "text": "(P6) L33631 Outpatient Physical and Occupational Therapy Services. Coverage indications, limitations and/or medical necessity.\nProsthetic training includes preparation of the stump, skin care, modification of prosthetic fit (revisions to socket liner or stump socks), and initial mobility and functional activity training.",
+    "cites": [
+     "P6"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 0.958,
+    "semantic": 1.0,
+    "evidence": {
+     "P6": "Prosthetic training includes preparation of the stump, skin care, modification of prosthetic fit (revisions to socket liner or stump socks), and initial mobility and functional activity training."
+    }
+   }
+  ]
+ },
+ {
+  "case": "A002",
+  "letter": "December 04, 2026\n\n[Medicare Administrative Contractor], Redetermination Unit\n\nRe: Request for redetermination of denied claim for injection, onabotulinumtoxina, 1 unit (J0585)\nBeneficiary: [Beneficiary name]   Medicare number: [MBI]   Claim number: [Claim number]   Date of service: [Date]\n\nTo whom it may concern:\n\nWe request a redetermination of the denied claim for injection, onabotulinumtoxina, 1 unit (J0585). The denied service is injection, onabotulinumtoxina, 1 unit (J0585), billed for Monoplegia of lower limb affecting right nondominant side (G83.13). L39909 Botulinum Toxin Injections. Coverage indications, limitations and/or medical necessity[1]. The subsequent dose of onabotulinumtoxinaA for both upper limb and lower limb spasticity in adults is based on the muscles affected, severity of muscle spasticity, prior response and adverse reaction history following treatment with botulinum toxins[1]. The dose is divided among selected muscles at a given treatment session. The subsequent dose of onabotulinumtoxinA must not exceed a dose of 400 Units for the upper limb, 400 Units for the lower limb, or a total dose of 600 Units per treatment session of multiple limbs when clinically justified and supported by documentation in the medical record[1].\n\nFor these reasons, we ask that the denial be reversed and the claim reprocessed for payment. Supporting medical records are enclosed.\n\nSincerely,\n\n[Provider name and signature]\n\nReferences\n[1] L39909: Botulinum Toxin Injections. Coverage indications, limitations and/or medical necessity, passage beginning \"The subsequent dose of onabotulinumtoxinA for both upper...\". Effective 2026-04-02. https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=39909\n",
+  "sentences": [
+   {
+    "text": "The claim for injection, onabotulinumtoxina, 1 unit (J0585), was denied because it is not deemed medically necessary by the payer, as stated in CO-50.",
+    "cites": [],
+    "supported": false,
+    "repaired": false,
+    "reasons": [
+     "cites no source"
+    ],
+    "lexical": 0.0,
+    "semantic": null,
+    "evidence": {}
+   },
+   {
+    "text": "According to L39909 Botulinum Toxin Injections, the subsequent dose of onabotulinumtoxinA for both upper limb and lower limb spasticity must not exceed a dose of 400 Units for the upper limb or 400 Units for the lower limb per treatment session.",
+    "cites": [],
+    "supported": false,
+    "repaired": false,
+    "reasons": [
+     "cites no source"
+    ],
+    "lexical": 0.0,
+    "semantic": null,
+    "evidence": {}
+   },
+   {
+    "text": "The claim was denied because it does not meet the coverage criteria that states the total subsequent dose of onabotulinumtoxinaA for multiple limbs must be clinically justified and supported by documentation in the medical record, as stated in L39909 Botulinum Toxin Injections.",
+    "cites": [],
+    "supported": false,
+    "repaired": false,
+    "reasons": [
+     "cites no source"
+    ],
+    "lexical": 0.0,
+    "semantic": null,
+    "evidence": {}
+   },
+   {
+    "text": "Since Monoplegia of lower limb affecting right nondominant side (G83.13) is a condition that meets the coverage criteria for subsequent doses of onabotulinumtoxinaA, we believe this claim should be reconsidered.",
+    "cites": [],
+    "supported": false,
+    "repaired": false,
+    "reasons": [
+     "cites no source"
+    ],
+    "lexical": 0.0,
+    "semantic": null,
+    "evidence": {}
+   },
+   {
+    "text": "The denied service is injection, onabotulinumtoxina, 1 unit (J0585), billed for Monoplegia of lower limb affecting right nondominant side (G83.13).",
+    "cites": [
+     "F1"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": null,
+    "evidence": {
+     "F1": "The denied service is injection, onabotulinumtoxina, 1 unit (J0585), billed for Monoplegia of lower limb affecting right nondominant side (G83.13)."
+    }
+   },
+   {
+    "text": "L39909 Botulinum Toxin Injections. Coverage indications, limitations and/or medical necessity.",
+    "cites": [
+     "P1"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 1.0,
+    "evidence": {
+     "P1": "Coverage indications, limitations and/or medical necessity."
+    }
+   },
+   {
+    "text": "The subsequent dose of onabotulinumtoxinaA for both upper limb and lower limb spasticity in adults is based on the muscles affected, severity of muscle spasticity, prior response and adverse reaction history following treatment with botulinum toxins.",
+    "cites": [
+     "P1"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 0.947,
+    "semantic": 1.0,
+    "evidence": {
+     "P1": "- The subsequent dose of onabotulinumtoxinA for both upper limb and lower limb spasticity in adults is based on the muscles affected, severity of muscle spasticity, prior response and adverse reaction history following treatment with botulinum toxins."
+    }
+   },
+   {
+    "text": "The dose is divided among selected muscles at a given treatment session. The subsequent dose of onabotulinumtoxinA must not exceed a dose of 400 Units for the upper limb, 400 Units for the lower limb, or a total dose of 600 Units per treatment session of multiple limbs when clinically justified and supported by documentation in the medical record.",
+    "cites": [
+     "P1"
+    ],
+    "supported": true,
+    "repaired": true,
+    "reasons": [],
+    "lexical": 1.0,
+    "semantic": 1.0,
+    "evidence": {
+     "P1": "The subsequent dose of onabotulinumtoxinA in adults must not exceed a dose of 400 Units for the upper limb, 400 Units for the lower limb, or a total dose of 600 Units per treatment session of multiple limbs per treatment session when clinically justified and supported by documentation in the medical record."
+    }
+   }
+  ]
+ }
+]

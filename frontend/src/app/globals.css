@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* "Case file": a manila folder and the inks stamped on it. See docs/DESIGN.md for roles and contrast results. */
+  --color-ink: #ead9ae; /* page: manila folder stock */
+  --color-surface: #f6edd3; /* folder insert sheet */
+  --color-raised: #fbf6e7; /* top sheet / selected */
+  --color-line: #cdbb8c; /* decorative rules between sheets */
+  --color-line-strong: #8a7a55; /* input and control borders (3:1) */
+  --color-fg: #1e1a14; /* typed text */
+  --color-muted: #5a4a2e;
+  --color-faint: #6a5a3a;
+  --color-rule: #b8a576;
+  --color-signal: #4a3c8c; /* the one accent: received-stamp violet = act / cited / verified */
+  --color-on-accent: #ffffff;
+  --color-violet: #3d3270; /* codes and ids, a deeper pass of the same ink */
+  --color-success: #2e6b3a; /* approved-stamp green: overturned */
+  --color-ember: #a3221b; /* denied-stamp red: rejected, errors */
+  --color-amber: #7a4f0e; /* pencil-orange warnings */
+  --color-paper: #fbf6e7;
+  --color-paper-ink: #1e1a14;
+  --font-sans: var(--font-plex-sans);
+  --font-mono: var(--font-plex-mono);
+  --font-display: var(--font-plex-serif);
+  --font-letter: var(--font-plex-serif);
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  background: var(--color-ink);
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-fg);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--color-signal) 40%, transparent);
+}
+
+.card {
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+  border-radius: 8px;
+}
+
+/* The letter: warm paper with ruled-line texture. */
+.paper {
+  background: var(--color-paper);
+  color: var(--color-paper-ink);
+  font-family: var(--font-plex-serif), Georgia, serif;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.8); opacity: 0.8; }
+  100% { transform: scale(2.4); opacity: 0; }
+}
+
+@keyframes shimmer {
+  from { background-position: -200% 0; }
+  to { background-position: 200% 0; }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--color-raised) 0%, var(--color-line) 50%, var(--color-raised) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s linear infinite;
+  border-radius: 0.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+@layer components {
+.field {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid var(--color-line-strong);
+  background: var(--color-raised);
+  padding: 0.7rem 0.95rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.field:focus {
+  border-color: var(--color-signal);
+  box-shadow: 0 0 0 1px var(--color-signal);
+}
+.field::placeholder {
+  color: var(--color-faint);
+  text-transform: none;
+}
+}
