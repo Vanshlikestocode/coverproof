@@ -60,10 +60,12 @@ jobs:
       - run: pip install -r requirements.txt playwright && playwright install chromium
       - name: Start API
         working-directory: backend
-        run: uvicorn app.main:app --port 8000 &
+        run: uvicorn app.main:app --port 8000 > ../api.log 2>&1 &
         env: { JWT_SECRET: ci-only-secret-0123456789abcdefghijklmnop, LLM_ENABLED: "false" }
       - name: Build and start web
         working-directory: frontend
-        run: npm ci && npm run build && (npx next start -p 3000 &) && npx --no-install wait-on -t 90000 http://localhost:3000 http://localhost:8000/api/health
+        run: npm ci && npm run build && (npx next start -p 3000 &) && npx --no-install wait-on -t 120000 http://localhost:3000 http-get://localhost:8000/api/health  # GET: FastAPI answers HEAD with 405
         env: { NEXT_PUBLIC_API_URL: "http://localhost:8000" }
       - run: python tests/e2e/journey.py --web http://localhost:3000 --no-screens --bundled-chromium
+      - if: failure()
+        run: cat api.log || true
