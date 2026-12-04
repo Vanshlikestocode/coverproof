@@ -27,6 +27,6 @@
     "eslint-config-next": "16.4.6",
     "tailwindcss": "4.3.3",
     "typescript": "^5",
-    "wait-on": "^8.0.5"
+    "wait-on": "^9.5.1"
   }
 }
