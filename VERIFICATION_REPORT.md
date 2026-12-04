@@ -9,7 +9,7 @@ Dates: 2026-11-30 to 2026-12-03 (IST). Machine: Apple M4, 16 GB, macOS. Every re
 | Main functionality works | PASS | Browser journey (`tests/e2e/journey.py`), including the no-sign-up demo |
 | AI functionality tested | PASS | Retrieval on 278 queries in two sets, checker on 657 labelled pairs, letters end-to-end on 30 cases × 4 configurations |
 | Frontend and backend integration | PASS | e2e against the production build + local API, then against live Vercel |
-| Critical automated tests pass | PASS | 79 pytest tests on SQLite; 35 API tests on Postgres 17; client validation suite |
+| Critical automated tests pass | PASS | 79 pytest tests on SQLite; 35 API tests on Postgres 17; client validation suite; GitHub Actions CI green on the public repo (python with SQLite and Postgres, frontend build, browser e2e). The first run failed only because `wait-on` probed `/api/health` with HEAD, which FastAPI answers with 405; it now uses GET |
 | Production build succeeds | PASS | `next build` (13 routes), Docker image, live deploy |
 | No known critical security issue | PASS | Independent review: 11 confirmed findings plus 1 hypothesis, all addressed (table below), each with a regression test where testable |
 | Documentation complete | PASS | README, this report, docs/DESIGN.md, docs/INTERVIEW_PREP.md, docs/BUSINESS.md, LinkedIn kit |
