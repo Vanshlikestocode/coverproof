@@ -136,7 +136,7 @@ export function NewCaseView({ demo = false }: { demo?: boolean } = {}) {
           </div>
 
           <div>
-            <div className="mb-2 flex items-center justify-between">
+            <div className="mb-2 flex flex-col gap-0.5 min-[480px]:flex-row min-[480px]:items-center min-[480px]:justify-between">
               <label className="text-sm text-muted">Clinical facts in the record</label>
               <span className="text-xs text-faint">{form.facts.filter((f) => f.trim()).length}/12 · each one becomes a citable source</span>
             </div>
@@ -154,7 +154,7 @@ export function NewCaseView({ demo = false }: { demo?: boolean } = {}) {
                           maxLength={420}
                           onChange={(e) => setFact(i, e.target.value)}
                           placeholder="Sleep test on 2026-08-20: AHI of 22 events per hour"
-                          className={clsx("field min-h-[46px] resize-y", f.length > 400 && "border-ember/60")}
+                          className={clsx("field field-sizing-content min-h-[4.75rem] resize-y sm:min-h-[46px]", f.length > 400 && "border-ember/60")}
                         />
                         {identifierHint(f) && <p className="mt-1 text-xs text-amber">{identifierHint(f)}</p>}
                         {f.length > 360 && <p className={clsx("mt-1 text-xs", f.length > 400 ? "text-ember" : "text-faint")}>{f.length}/400</p>}
