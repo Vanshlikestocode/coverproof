@@ -1,11 +1,11 @@
 frontend/node_modules
 frontend/.next
-data
-.venv
-tests
-assets
-docs
-.claude
+/data
+/.venv
+/tests
+/assets
+/docs
+/.claude
 ai-engine/scripts
 ai-engine/artifacts/checker_pairs.json
 ai-engine/artifacts/eval_queries.json
