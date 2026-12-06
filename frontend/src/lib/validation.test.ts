@@ -33,3 +33,10 @@ assert.match(identifierHint("MBI 1EG4-TE5-MK73") ?? "", /Medicare number/);
 assert.match(identifierHint("call 555-123-4567") ?? "", /phone/);
 assert.equal(identifierHint("AHI 22 events per hour on 2026-09-12"), null);
 console.log("validation.ts case-form assertions passed");
+
+import { redactText } from "./validation.ts";
+const red = redactText("MBI 1EG4-TE5-MK73, call (555) 123-4567, DOB: 04/12/1950, jo@clinic.org. AHI 22 on 2026-09-16.");
+assert.equal(red.count, 4);
+assert.ok(!/1EG4|123-4567|04\/12\/1950|jo@clinic/.test(red.text));
+assert.match(red.text, /AHI 22 on 2026-09-16/);
+console.log("validation.ts redaction assertions passed");

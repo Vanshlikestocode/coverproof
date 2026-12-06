@@ -7,6 +7,7 @@ import clsx from "clsx";
 import data from "@/data/landing.json";
 import { HeroClaim } from "./landing/HeroClaim";
 import { Pipeline } from "./landing/Pipeline";
+import { Pricing } from "./Pricing";
 import { Logo } from "./Logo";
 import { AnimatedNumber, Reveal, WordsIn } from "./motion";
 
@@ -27,11 +28,12 @@ export function Landing() {
             <a href="#how" className="hover:text-fg">How it works</a>
             <a href="#results" className="hover:text-fg">Results</a>
             <a href="#letter" className="hover:text-fg">Sample letter</a>
+            <a href="#pricing" className="hover:text-fg">Pricing</a>
             <a href={REPO} className="hover:text-fg">Code</a>
           </div>
           <div className="ml-auto flex items-center gap-2">
             <Link href="/login" className="whitespace-nowrap rounded-lg px-3 py-2 text-sm text-muted hover:text-fg">Sign in</Link>
-            <Link href="/try" className="whitespace-nowrap rounded-md bg-signal px-3.5 py-2 text-sm font-medium text-on-accent">Try it now</Link>
+            <Link href="/check" className="whitespace-nowrap rounded-md bg-signal px-3.5 py-2 text-sm font-medium text-on-accent">Try it now</Link>
           </div>
         </div>
       </nav>
@@ -44,18 +46,18 @@ export function Landing() {
               <span className="h-1.5 w-1.5 rounded-full bg-signal" /> Medicare denial appeals, grounded in CMS coverage policy
             </motion.p>
             <h1 className="mt-6 font-display text-5xl font-medium leading-[1.02] md:text-7xl">
-              <WordsIn text="Every denial has a policy." />
+              <WordsIn text="Check the claim against the LCD" />
               <br />
-              <WordsIn text="Cite it." delay={0.45} />
+              <WordsIn text="before you bill." delay={0.45} />
             </h1>
             <motion.p initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.8 }} className="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-              CoverProof searches {data.corpus.docs.toLocaleString()} national and local Medicare coverage determinations, drafts the appeal, and refuses to keep any sentence the cited policy text does not support.
+              CoverProof checks CPAP and home oxygen documentation against the LCD, the policy article and the Standard Documentation Requirements, and quotes the paragraph behind every criterion. It runs in your browser, so case text never leaves it. When a claim is denied anyway, it drafts the appeal from {data.corpus.docs.toLocaleString()} Medicare coverage policies and keeps only sentences the cited text supports.
             </motion.p>
             <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1 }} className="mt-9 flex flex-wrap items-center gap-3">
-                <Link href="/try" className="group flex items-center gap-2 rounded-lg bg-signal px-5 py-3.5 font-medium text-on-accent">
-                  Try it on a denial, no sign-up <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                <Link href="/check" className="group flex items-center gap-2 rounded-lg bg-signal px-5 py-3.5 font-medium text-on-accent">
+                  Check a CPAP or oxygen case, no sign-up <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </Link>
-              <a href="#how" className="rounded-lg border border-line px-5 py-3.5 text-muted hover:border-line-strong hover:text-fg">See how it works</a>
+              <Link href="/try" className="rounded-lg border border-line px-5 py-3.5 text-muted hover:border-line-strong hover:text-fg">Draft an appeal letter</Link>
             </motion.div>
             <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.2 }} className="mt-10 flex flex-wrap gap-x-8 gap-y-3 text-sm">
               {[
@@ -208,6 +210,8 @@ export function Landing() {
         </section>
       )}
 
+      <Pricing />
+
       {/* STACK + CTA */}
       <section className="relative border-t border-line">
         <div className="relative mx-auto max-w-6xl px-6 py-24 text-center">
@@ -230,8 +234,8 @@ export function Landing() {
             Answer the next denial with the rule.
           </h2>
           <div className="mt-10 flex justify-center gap-3">
-              <Link href="/try" className="group flex items-center gap-2 rounded-lg bg-signal px-6 py-4 font-medium text-on-accent">
-                Try it now <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+              <Link href="/check" className="group flex items-center gap-2 rounded-lg bg-signal px-6 py-4 font-medium text-on-accent">
+                Run a pre-bill check <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>
             <a href={REPO} className="flex items-center gap-2 rounded-lg border border-line px-6 py-4 text-muted hover:text-fg">
               <Code2 className="h-4 w-4" /> Source

@@ -8,7 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://coverproof.vercel.app/try"><b>Try it (no sign-up)</b></a> ·
+  <a href="https://coverproof.vercel.app/check"><b>Pre-bill check (no sign-up)</b></a> ·
+  <a href="https://coverproof.vercel.app/try">Appeal demo</a> ·
   <a href="#evaluation">Evaluation</a> ·
   <a href="#architecture">Architecture</a> ·
   <a href="#run-it-locally">Run locally</a> ·
@@ -16,6 +17,30 @@
 </p>
 
 ---
+
+## Pre-bill DME check (the main product)
+
+Small DME suppliers and independent billers check an order before billing Medicare at **https://coverproof.vercel.app/check**. It needs no account, and two synthetic demo cases are built in.
+
+- **Items:** CPAP (E0601) and stationary home oxygen (E1390, E0439). Bi-level (E0470) and portable oxygen have extra LCD criteria and aren't covered yet.
+- **Sources:** each coverage criterion comes with the paragraph it rests on, quoted from LCD L33718 or L33797, the policy article (A52467 or A52514) and the Standard Documentation Requirements article A55426. `ai-engine/scripts/build_dme_checklists.py` pulls every quote verbatim from the CMS export and fails if an anchor phrase is missing.
+- **Verdicts:** paste the order and notes, and each criterion is marked met, missing, unclear or not met. Thresholds are read from the policy:
+  - AHI/RDI of at least 15 with 30+ events, or 5–14 with a qualifying symptom and 10+ events.
+  - 4+ hours a night on 70% of nights.
+  - SpO2 ≤88% or PO2 ≤55 for Group I; 89% or 56–59 plus edema, pulmonary hypertension or hematocrit over 56% for Group II.
+- **Documentation rules:**
+  - Tests performed by the supplier don't qualify, and neither does unsupervised home testing.
+  - Supplier-prepared statements and attestations don't count as medical record.
+  - Signature stamps are rejected.
+- **Modifiers:** it suggests KX (PAP, months 1–3 versus 4+) or N1/N2 (oxygen).
+- **Privacy:** the check is pure TypeScript (`frontend/src/lib/dmecheck.ts`). It runs in the browser tab, makes no request with the case text and stores nothing. A "Remove identifiers" helper strips MBIs, SSNs, phones, emails, DOBs and record numbers; names and addresses must be removed by hand.
+- **Price:** published at $49 per user a month, or $149 for up to 5 seats. Billing isn't switched on during the beta.
+- **Limits:**
+  - It reads only what is pasted, and it can't confirm that an evaluation came before the sleep test.
+  - "Met" needs explicit wording; anything ambiguous is "unclear".
+  - It's a checklist aid, not a coverage decision.
+
+The appeal-letter copilot below is the second feature: when a claim is denied anyway, it drafts the appeal with checked citations.
 
 ## The problem
 
@@ -225,12 +250,8 @@ CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs lint, the tests
 
 ## Roadmap
 
-**Planned upgrade: the provider pivot.** Free, grant-funded tools already draft patient appeal letters, so the paid niche is LCD/NCD citation checking for providers (DME suppliers, small practices, billing teams), priced around $49–149 a month. The plan:
-- Lead with the citation checker ("prove every sentence of your appeal against the policy").
-- Process uploaded letters in the browser only.
-- Keep CPT descriptors out.
-
-It changes `frontend/src/components/Landing.tsx` and `NewCaseView.tsx` (a letter-checking mode), adds a batch check endpoint next to `/api/cases/{id}/check` in `backend/app/main.py`, and updates `docs/BUSINESS.md`. It isn't built yet.
+- LCD and policy-article change alerts per HCPCS code, from a weekly Medicare Coverage Database sync.
+- More DME families after CPAP and oxygen (hospital beds, glucose monitors, orthoses), using the same quote-verified checklist builder.
 
 
 - An NLI gate for the checker; a reranker fine-tuned on CMS query/span pairs.

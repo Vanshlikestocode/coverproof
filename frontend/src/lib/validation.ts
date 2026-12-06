@@ -110,3 +110,20 @@ export function identifierHint(v: string): string | null {
   const hit = IDENTIFIERS.find(([, re]) => re.test(v));
   return hit ? `Looks like ${hit[0]}. It will be redacted; letters use placeholders instead.` : null;
 }
+
+const REDACT: [string, RegExp][] = [
+  ["EMAIL", /(?<![\w.+-])[\w][\w.+-]{0,63}@[\w-]{1,63}(?:\.[\w-]{1,63}){1,8}\b/g],
+  ["SSN", /\b\d{3}-\d{2}-\d{4}\b/g],
+  ["MBI", /\b[1-9][AC-HJKMNP-RT-Y][AC-HJKMNP-RT-Y0-9]\d-?[AC-HJKMNP-RT-Y][AC-HJKMNP-RT-Y0-9]\d-?[AC-HJKMNP-RT-Y]{2}\d{2}\b/gi],
+  ["PHONE", /(?<!\d)(?:\+?1[ .-]?)?(?:\(\d{3}\)\s?|\d{3}[ .-])\d{3}[ .-]\d{4}(?!\d)/g],
+  ["DOB", /\b(?:DOB|date of birth|born(?: on)?)\s*[:#]?\s*(?:[A-Za-z]{3,9}\.? \d{1,2},? \d{4}|[\d/.-]{6,10})/gi],
+  ["MRN", /\b(?:MRN|medical record (?:number|no\.?)|member id|claim (?:number|no\.?|#))\s*[:#]?\s*[A-Z0-9-]{4,30}/gi],
+];
+
+/** Redaction helper for the pre-bill checker. Runs in the browser; names and addresses are not detected. */
+export function redactText(v: string): { text: string; count: number } {
+  let count = 0;
+  let text = v;
+  for (const [label, re] of REDACT) text = text.replace(re, () => (count++, `[${label}]`));
+  return { text, count };
+}
